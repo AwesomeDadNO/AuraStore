@@ -3,6 +3,15 @@
   "lastUpdated": "2026-11-29",
   "catalog": [
     {
+      "id": "org.community.videogames",
+      "name": "Video Game Adaptations",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Community",
+      "description": "Watch the greatest video game adaptations: Prestige TV, blockbuster films, animations, and classic gaming franchises.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/VideoGameAdaptations/manifest.json"
+    },
+    {
       "id": "org.community.nordichub",
       "name": "Nordisk Krim & Drama",
       "version": "1.0.0",
