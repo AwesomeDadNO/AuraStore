@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "catalog": [
     {
+      "id": "org.community.jamesbond",
+      "name": "James Bond 007",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Watch all 25 official James Bond 007 films, organized chronologically by actor eras: Daniel Craig, Pierce Brosnan, Timothy Dalton, Roger Moore, and Sean Connery.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/JamesBond007/manifest.json"
+    },
+    {
       "id": "org.community.wizardingandmiddleearth",
       "name": "Wizarding World & Middle-earth",
       "version": "1.0.0",
@@ -81,6 +90,14 @@
       "requires": [
         "auracore"
       ]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.jamesbond",
+      "name": "James Bond 007",
+      "version": "1.0.0",
+      "description": "Watch all 25 official James Bond 007 films, organized chronologically by actor eras: Daniel Craig, Pierce Brosnan, Timothy Dalton, Roger Moore, and Sean Connery.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/JamesBond007/manifest.json"
     },
     {
       "kind": "json-plugin",

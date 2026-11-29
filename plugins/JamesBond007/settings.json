@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine James Bond 007 visningsinnstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver James Bond 007",
+          "description": "Vis James Bond 007 i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per epoke",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eras",
+      "title": "Bond-epoker",
+      "description": "Velg hvilke skuespiller-epoker du vil vise i katalogen.",
+      "fields": [
+        {
+          "id": "craig",
+          "type": "toggle",
+          "label": "Daniel Craig Era (2006–2021)",
+          "description": "Casino Royale, Quantum of Solace, Skyfall, Spectre og No Time to Die",
+          "value": true
+        },
+        {
+          "id": "brosnan",
+          "type": "toggle",
+          "label": "Pierce Brosnan Era (1995–2002)",
+          "description": "GoldenEye, Tomorrow Never Dies, The World Is Not Enough og Die Another Day",
+          "value": true
+        },
+        {
+          "id": "dalton",
+          "type": "toggle",
+          "label": "Timothy Dalton Era (1987–1989)",
+          "description": "The Living Daylights og Licence to Kill",
+          "value": true
+        },
+        {
+          "id": "moore",
+          "type": "toggle",
+          "label": "Roger Moore Era (1973–1985)",
+          "description": "Live and Let Die, The Spy Who Loved Me, Moonraker og Octopussy",
+          "value": true
+        },
+        {
+          "id": "connery",
+          "type": "toggle",
+          "label": "Sean Connery & George Lazenby (1962–1971)",
+          "description": "Dr. No, From Russia with Love, Goldfinger, Thunderball og Diamonds Are Forever",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

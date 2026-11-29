@@ -1,0 +1,39 @@
+{
+  "id": "org.community.jamesbond",
+  "name": "James Bond 007",
+  "version": "1.0.0",
+  "description": "Watch all 25 official James Bond 007 films, organized chronologically by actor eras: Daniel Craig, Pierce Brosnan, Timothy Dalton, Roger Moore, and Sean Connery.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "bond_movies",
+      "name": "007 Movies"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "jamesbond",
+      "title": "James Bond 007",
+      "icon": "shield",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/JamesBond007/catalogs.json",
+      "order": 40
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/JamesBond007/settings.json"
+    }
+  }
+}
