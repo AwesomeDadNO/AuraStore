@@ -3,6 +3,15 @@
   "lastUpdated": "2026-11-29",
   "catalog": [
     {
+      "id": "org.community.imdbtoplegends",
+      "name": "IMDb Top 250 & Oscar Legends",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Community",
+      "description": "Watch all-time masterworks: IMDb Top 250, Oscar Best Picture winners (2000–2025), legendary TV series, and acclaimed miniseries.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/IMDbTopLegends/manifest.json"
+    },
+    {
       "id": "org.community.jamesbond",
       "name": "James Bond 007",
       "version": "1.0.0",

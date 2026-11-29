@@ -1,0 +1,45 @@
+{
+  "id": "org.community.imdbtoplegends",
+  "name": "IMDb Top 250 & Oscar Legends",
+  "version": "1.0.0",
+  "description": "Watch all-time masterworks: IMDb Top 250, Oscar Best Picture winners (2000–2025), legendary TV series, and acclaimed miniseries.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "imdb_movies",
+      "name": "IMDb Movies"
+    },
+    {
+      "type": "series",
+      "id": "imdb_series",
+      "name": "IMDb Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "imdbtoplegends",
+      "title": "IMDb Legends",
+      "icon": "star",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/IMDbTopLegends/catalogs.json",
+      "order": 41
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/IMDbTopLegends/settings.json"
+    }
+  }
+}

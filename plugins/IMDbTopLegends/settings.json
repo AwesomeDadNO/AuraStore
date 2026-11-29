@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine IMDb Top 250 & Oscar Legends innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver IMDb Legends",
+          "description": "Vis IMDb Legends i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "title": "Kategorier og samlinger",
+      "description": "Velg hvilke samlinger du vil vise på siden.",
+      "fields": [
+        {
+          "id": "imdb_movies",
+          "type": "toggle",
+          "label": "IMDb All-Time Toppfilmer",
+          "description": "The Shawshank Redemption, The Godfather, The Dark Knight, Pulp Fiction m.fl.",
+          "value": true
+        },
+        {
+          "id": "oscar_winners",
+          "type": "toggle",
+          "label": "Oscar Beste Film Vinnere (2000–2025)",
+          "description": "Oppenheimer, Parasite, Gladiator, The Departed, 12 Years a Slave m.fl.",
+          "value": true
+        },
+        {
+          "id": "imdb_series",
+          "type": "toggle",
+          "label": "Legendariske TV-serier",
+          "description": "Breaking Bad, The Wire, The Sopranos, Succession, Game of Thrones m.fl.",
+          "value": true
+        },
+        {
+          "id": "miniseries",
+          "type": "toggle",
+          "label": "Kritikerroste Miniserier",
+          "description": "Chernobyl, Band of Brothers, The Queen's Gambit, True Detective m.fl.",
+          "value": true
+        }
+      ]
+    }
+  ]
+}
