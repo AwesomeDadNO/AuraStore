@@ -27,7 +27,7 @@
       "enabled": true,
       "route": "directorsshowcase",
       "title": "Master Directors",
-      "icon": "video_camera_back",
+      "icon": "movie",
       "layout": "catalog_rows",
       "path": "/AuraStore/plugins/MasterDirectors/catalogs.json",
       "order": 42

@@ -33,7 +33,7 @@
       "enabled": true,
       "route": "fantasylegends",
       "title": "Fantasy Legends",
-      "icon": "auto_stories",
+      "icon": "star",
       "layout": "catalog_rows",
       "path": "/AuraStore/plugins/WizardingAndMiddleEarth/catalogs.json",
       "order": 39

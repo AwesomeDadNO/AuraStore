@@ -27,7 +27,7 @@
       "enabled": true,
       "route": "jamesbond",
       "title": "James Bond 007",
-      "icon": "shield",
+      "icon": "movie",
       "layout": "catalog_rows",
       "path": "/AuraStore/plugins/JamesBond007/catalogs.json",
       "order": 40

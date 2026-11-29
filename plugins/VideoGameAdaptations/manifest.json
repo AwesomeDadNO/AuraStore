@@ -33,7 +33,7 @@
       "enabled": true,
       "route": "videogames",
       "title": "Gaming Hub",
-      "icon": "sports_esports",
+      "icon": "apps",
       "layout": "catalog_rows",
       "path": "/AuraStore/plugins/VideoGameAdaptations/catalogs.json",
       "order": 44

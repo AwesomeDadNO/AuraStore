@@ -33,7 +33,7 @@
       "enabled": true,
       "route": "nordichub",
       "title": "Nordisk Hub",
-      "icon": "flag",
+      "icon": "tv",
       "layout": "catalog_rows",
       "path": "/AuraStore/plugins/NordicHub/catalogs.json",
       "order": 43
