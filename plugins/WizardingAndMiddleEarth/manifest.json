@@ -1,0 +1,45 @@
+{
+  "id": "org.community.wizardingandmiddleearth",
+  "name": "Wizarding World & Middle-earth",
+  "version": "1.0.0",
+  "description": "Watch the complete Wizarding World and Middle-earth sagas! Harry Potter, Fantastic Beasts, The Lord of the Rings, The Hobbit, and The Rings of Power organized chronologically.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "fantasy_movies",
+      "name": "Fantasy Movies"
+    },
+    {
+      "type": "series",
+      "id": "fantasy_series",
+      "name": "Fantasy Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "fantasylegends",
+      "title": "Fantasy Legends",
+      "icon": "auto_stories",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/WizardingAndMiddleEarth/catalogs.json",
+      "order": 39
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/WizardingAndMiddleEarth/settings.json"
+    }
+  }
+}

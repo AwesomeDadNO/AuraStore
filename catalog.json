@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "catalog": [
     {
+      "id": "org.community.wizardingandmiddleearth",
+      "name": "Wizarding World & Middle-earth",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Watch the complete Wizarding World and Middle-earth sagas! Harry Potter, Fantastic Beasts, The Lord of the Rings, The Hobbit, and The Rings of Power organized chronologically.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/WizardingAndMiddleEarth/manifest.json"
+    },
+    {
       "id": "org.community.dcuniverse",
       "name": "DC Universe",
       "version": "1.0.0",
@@ -69,7 +78,17 @@
     {
       "kind": "builtin-module",
       "id": "aura.home",
-      "requires": ["auracore"]
+      "requires": [
+        "auracore"
+      ]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.wizardingandmiddleearth",
+      "name": "Wizarding World & Middle-earth",
+      "version": "1.0.0",
+      "description": "Watch the complete Wizarding World and Middle-earth sagas! Harry Potter, Fantastic Beasts, The Lord of the Rings, The Hobbit, and The Rings of Power organized chronologically.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/WizardingAndMiddleEarth/manifest.json"
     },
     {
       "kind": "json-plugin",

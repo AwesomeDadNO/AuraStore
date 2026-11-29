@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Wizarding World & Middle-earth innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Fantasy Legends",
+          "description": "Vis Wizarding World & Middle-earth i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per saga/kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "universes",
+      "title": "Universer og sagaer",
+      "description": "Velg hvilke fantasy-sagaer du vil vise i katalogen din.",
+      "fields": [
+        {
+          "id": "harry_potter",
+          "type": "toggle",
+          "label": "Harry Potter (År 1–7)",
+          "description": "Alle 8 Harry Potter-filmene samt jubileumsspesialer og programmer",
+          "value": true
+        },
+        {
+          "id": "fantastic_beasts",
+          "type": "toggle",
+          "label": "Fantastic Beasts Sagaen",
+          "description": "Fantastic Beasts 1–3 og magizoologiske eventyr",
+          "value": true
+        },
+        {
+          "id": "lotr",
+          "type": "toggle",
+          "label": "The Lord of the Rings (Ringenes Herre)",
+          "description": "Ringenes brorskap, To tårn, Atter en konge og Krigen om Rohirrim",
+          "value": true
+        },
+        {
+          "id": "hobbit",
+          "type": "toggle",
+          "label": "The Hobbit Trilogien",
+          "description": "En uventet reise, Smaugs ødemark og Femhærerslaget",
+          "value": true
+        },
+        {
+          "id": "lore",
+          "type": "toggle",
+          "label": "The Rings of Power & Middle-earth Lore",
+          "description": "Maktens ringer, animerte klassikere og Tolkien-biopic",
+          "value": true
+        }
+      ]
+    }
+  ]
+}
