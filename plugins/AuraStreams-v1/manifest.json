@@ -1,0 +1,30 @@
+{
+  "id": "no.aura.streams",
+  "name": "AuraStreams",
+  "version": "1.0.0",
+  "description": "Modulær flerkildeløser for film og serier med Debrid-akselerasjon, 7s parallell innhenting og TV-fargetilpasning.",
+  "resources": [
+    {
+      "name": "stream",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "idPrefixes": [
+        "tt"
+      ]
+    }
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  }
+}
