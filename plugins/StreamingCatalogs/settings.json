@@ -1,7 +1,42 @@
 {
   "schemaVersion": 1,
-  "notice": "Velg hvilke strømmetjenester du vil vise i katalogen din.",
+  "notice": "Konfigurer dine strømmetjenester og visningsinnstillinger.",
   "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer antall titler og visning per tjeneste.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Streaming Catalogs",
+          "description": "Vis Streaming i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per strømmetjeneste",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "100 titler"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "services",
       "title": "Strømmetjenester",
