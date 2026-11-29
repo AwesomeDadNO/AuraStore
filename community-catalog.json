@@ -3,6 +3,15 @@
   "lastUpdated": "2026-11-29",
   "catalog": [
     {
+      "id": "org.community.dcuniverse",
+      "name": "DC Universe",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Community",
+      "description": "Watch the entire DC Universe! The Dark Knight & Gotham, The DCEU, Zack Snyder's Justice League, The New DCU, Elseworlds, and DC Animation!",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/DCUniverse/manifest.json"
+    },
+    {
       "id": "org.community.starwars",
       "name": "Star Wars",
       "version": "1.0.0",

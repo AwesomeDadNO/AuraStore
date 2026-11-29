@@ -1,0 +1,45 @@
+{
+  "id": "org.community.dcuniverse",
+  "name": "DC Universe",
+  "version": "1.0.0",
+  "description": "Watch the entire DC Universe! The Dark Knight & Gotham, The DCEU, Zack Snyder's Justice League, The New DCU, Elseworlds, and DC Animation!",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "dc_movies",
+      "name": "DC Movies"
+    },
+    {
+      "type": "series",
+      "id": "dc_series",
+      "name": "DC Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "dcuniverse",
+      "title": "DC Universe",
+      "icon": "movie",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/DCUniverse/catalogs.json",
+      "order": 38
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/DCUniverse/settings.json"
+    }
+  }
+}

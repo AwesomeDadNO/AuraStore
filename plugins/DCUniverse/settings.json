@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine DC Universe-visningsinnstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver DC Universe",
+          "description": "Vis DC Universe i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per saga/kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eras",
+      "title": "Sagaer og tidslinjer",
+      "description": "Velg hvilke DC-sagaer du vil vise i katalogen din.",
+      "fields": [
+        {
+          "id": "darkknight",
+          "type": "toggle",
+          "label": "The Dark Knight & Gotham Saga",
+          "description": "Batman Begins, The Dark Knight, The Batman, Joker og The Penguin",
+          "value": true
+        },
+        {
+          "id": "dceu",
+          "type": "toggle",
+          "label": "The DC Extended Universe (DCEU)",
+          "description": "Man of Steel, Wonder Woman, Zack Snyder's Justice League og Peacemaker",
+          "value": true
+        },
+        {
+          "id": "newdcu",
+          "type": "toggle",
+          "label": "The New DCU: Chapter 1 – Gods and Monsters",
+          "description": "Creature Commandos og Superman (2025)",
+          "value": true
+        },
+        {
+          "id": "classics",
+          "type": "toggle",
+          "label": "DC Classics & Elseworlds",
+          "description": "Superman (1978), Batman (1989), Constantine og Watchmen",
+          "value": true
+        },
+        {
+          "id": "animation",
+          "type": "toggle",
+          "label": "DC Animated Universe & Classics",
+          "description": "Batman: TAS, Mask of the Phantasm, Flashpoint Paradox og Caped Crusader",
+          "value": true
+        },
+        {
+          "id": "tv",
+          "type": "toggle",
+          "label": "DC Television & Arrowverse",
+          "description": "Smallville, Arrow, The Flash, Gotham, Lucifer og The Sandman",
+          "value": true
+        }
+      ]
+    }
+  ]
+}
