@@ -1,0 +1,107 @@
+{
+ "description": "Nyt roen på TV-skjermen: Bergensbanen minutt for minutt, knitrende peisbål, storslått naturkunst og nattens jordklode.",
+ "items": [
+  {
+   "id": "tmdb:52619",
+   "title": "Bergensbanen Minute By Minute",
+   "type": "movie",
+   "group": "Norsk Sakte-TV & Togminutter",
+   "year": "2009",
+   "rating": 6.7,
+   "description": "Bergensbanen is a real time documentary film of the entire journey by rail from Bergen to Oslo in Norway. The journey, lasting ...",
+   "poster": "https://image.tmdb.org/t/p/w500/xguUYC1ZMAkbuLmDE5qwfuU0jvc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7AhuwZOFDy3oA4sAE100s2PImD5.jpg",
+   "hero": true
+  },
+  {
+   "id": "tmdb:868822",
+   "title": "Nordlandsbanen Minute by Minute",
+   "type": "movie",
+   "group": "Norsk Sakte-TV & Togminutter",
+   "year": "2012",
+   "rating": 0.0,
+   "description": "Nordlandsbanen minute by minute – season by season – train journey north of the Arctic Circle depicted a 9-hour and 50 minute j...",
+   "poster": "https://image.tmdb.org/t/p/w500/e32Nat28o0t9wncIilJYPicWtP3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/e32Nat28o0t9wncIilJYPicWtP3.jpg"
+  },
+  {
+   "id": "tmdb:1045648",
+   "title": "Slow TV: Train Ride Bergen to Oslo",
+   "type": "movie",
+   "group": "Norsk Sakte-TV & Togminutter",
+   "year": "2009",
+   "rating": 7.0,
+   "description": "Take in the passing landscapes captured by train-mounted cameras during a rail journey through forests and mountains between Be...",
+   "poster": "https://image.tmdb.org/t/p/w500/bNaUALMD0FH6lK0Aq8jG78sC3hT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/f3beHUhfYn44noZ0M4xeS2Y1hnk.jpg"
+  },
+  {
+   "id": "tmdb:470412",
+   "title": "Fireplace for Your Home: Birchwood Edition",
+   "type": "movie",
+   "group": "Knitrende Peis & Ro",
+   "year": "2015",
+   "rating": 6.3,
+   "description": "Everyone's favorite Yuletide fireplace snaps and crackles in crystal clear, high-def holiday warmth.",
+   "poster": "https://image.tmdb.org/t/p/w500/uV48XeuVjS9Tq1JwxG4a4i0izRH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/wlZFLvT6GEHatSVaiY0QHVgUS6X.jpg",
+   "hero": true
+  },
+  {
+   "id": "tmdb:836877",
+   "title": "Festive Fireplace",
+   "type": "movie",
+   "group": "Knitrende Peis & Ro",
+   "year": "2019",
+   "rating": 6.5,
+   "description": "Cozy up to a Christmas hearth and be warmed by a soothing and joyful atmosphere of holiday merriment, perfect for adults, famil...",
+   "poster": "https://image.tmdb.org/t/p/w500/8Ut5zZY9SgD0QgsmIbw7Xe55W8w.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/8Ut5zZY9SgD0QgsmIbw7Xe55W8w.jpg"
+  },
+  {
+   "id": "tmdb:86866",
+   "title": "Moving Art",
+   "type": "tv",
+   "group": "Naturkunst & Planet Earth (Ambient)",
+   "year": "2014",
+   "rating": 5.6,
+   "description": "Experience nature's art as filmmaker Louie Schwartzberg highlights the beauty that lurks in oceans, forests, deserts and flowers.",
+   "poster": "https://image.tmdb.org/t/p/w500/g4YBmzX5yyu9w3oyBIurVcFzMKf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/hQFp2EaQVyrqnuxJyA8PT4pG3iX.jpg",
+   "hero": true
+  },
+  {
+   "id": "tmdb:384043",
+   "title": "National Parks Adventure",
+   "type": "movie",
+   "group": "Naturkunst & Planet Earth (Ambient)",
+   "year": "2016",
+   "rating": 6.9,
+   "description": "Narrated by Academy Award winner Robert Redford, National Parks Adventure takes audiences on the ultimate off-trail adventure i...",
+   "poster": "https://image.tmdb.org/t/p/w500/99jWy83PKvb1JD6QwsaSqgNuFK5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/fZ97SMBcfqAsXcSByWRYhJQj2Ze.jpg"
+  },
+  {
+   "id": "tmdb:97861",
+   "title": "Night on Earth",
+   "type": "tv",
+   "group": "Naturkunst & Planet Earth (Ambient)",
+   "year": "2020",
+   "rating": 7.4,
+   "description": "This nature series’ new technology lifts night’s veil to reveal the hidden lives of the world’s creatures, from lions on the hu...",
+   "poster": "https://image.tmdb.org/t/p/w500/dKrX0hF1CqLWlCXnksd7jvrb7tw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/bIerlT4nsDmjzOAe8k1zfIIWouW.jpg"
+  },
+  {
+   "id": "tmdb:250691",
+   "title": "Moving Art: Forests",
+   "type": "movie",
+   "group": "Naturkunst & Planet Earth (Ambient)",
+   "year": "2014",
+   "rating": 8.7,
+   "description": "Viewers will marvel at the majesty of nature's gentle giants through the seasons as famed filmmaker Louie Schwartzberg journeys...",
+   "poster": "https://image.tmdb.org/t/p/w500/3P8O4Al5MmepX8eHtfuBktxFpvC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/3P8O4Al5MmepX8eHtfuBktxFpvC.jpg"
+  }
+ ]
+}

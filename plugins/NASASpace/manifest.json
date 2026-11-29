@@ -1,0 +1,45 @@
+{
+  "id": "org.community.nasaspace",
+  "name": "NASA & Deep Space",
+  "version": "1.0.0",
+  "description": "Explore the cosmos: Real-life Apollo missions, Space Shuttle history, deep space exploration, and sci-fi space epics.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "nasaspace_movies",
+      "name": "NASA & Deep Space Movies"
+    },
+    {
+      "type": "series",
+      "id": "nasaspace_series",
+      "name": "NASA & Deep Space Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "nasaspace",
+      "title": "NASA & Deep Space",
+      "icon": "movie",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/NASASpace/catalogs.json",
+      "order": 48
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/NASASpace/settings.json"
+    }
+  }
+}

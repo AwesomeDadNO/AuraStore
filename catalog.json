@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "catalog": [
     {
+      "id": "org.community.nasaspace",
+      "name": "NASA & Deep Space",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Explore the cosmos: Real-life Apollo missions, Space Shuttle history, deep space exploration, and sci-fi space epics.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/NASASpace/manifest.json"
+    },
+    {
+      "id": "org.community.saktetvambient",
+      "name": "Sakte-TV & Ambient",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Nyt roen på TV-skjermen: Bergensbanen minutt for minutt, knitrende peisbål, storslått naturkunst og nattens jordklode.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/SakteTvAmbient/manifest.json"
+    },
+    {
       "id": "org.community.kidsfamily",
       "name": "Kids & Family Zone",
       "version": "1.0.0",
@@ -153,6 +171,22 @@
       "requires": [
         "auracore"
       ]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.nasaspace",
+      "name": "NASA & Deep Space",
+      "version": "1.0.0",
+      "description": "Explore the cosmos: Real-life Apollo missions, Space Shuttle history, deep space exploration, and sci-fi space epics.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/NASASpace/manifest.json"
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.saktetvambient",
+      "name": "Sakte-TV & Ambient",
+      "version": "1.0.0",
+      "description": "Nyt roen på TV-skjermen: Bergensbanen minutt for minutt, knitrende peisbål, storslått naturkunst og nattens jordklode.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/SakteTvAmbient/manifest.json"
     },
     {
       "kind": "json-plugin",

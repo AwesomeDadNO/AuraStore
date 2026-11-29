@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Sakte-TV & Ambient innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Sakte-TV & Ambient",
+          "description": "Vis Sakte-TV & Ambient i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "title": "Kategorier",
+      "description": "Velg hvilke kategorier du vil vise på siden.",
+      "fields": [
+        {
+          "id": "trains",
+          "type": "toggle",
+          "label": "Norsk Sakte-TV & Togminutter",
+          "description": "Bergensbanen, Nordlandsbanen minutt for minutt",
+          "value": true
+        },
+        {
+          "id": "fireplace",
+          "type": "toggle",
+          "label": "Knitrende Peis & Ro",
+          "description": "Peisbål i 4K med ekte knitring",
+          "value": true
+        },
+        {
+          "id": "nature",
+          "type": "toggle",
+          "label": "Naturkunst & Planet Earth (Ambient)",
+          "description": "Moving Art, National Parks, Night on Earth",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine NASA & Deep Space innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver NASA & Deep Space",
+          "description": "Vis NASA & Deep Space i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "title": "Kategorier",
+      "description": "Velg hvilke kategorier du vil vise på siden.",
+      "fields": [
+        {
+          "id": "apollo",
+          "type": "toggle",
+          "label": "Romfartens Historie & Apollo",
+          "description": "Apollo 11, For All Mankind, First Man, Apollo 13",
+          "value": true
+        },
+        {
+          "id": "deepspace",
+          "type": "toggle",
+          "label": "Dyprommet & Kosmos",
+          "description": "Cosmos, Return to Space, Challenger, Mars",
+          "value": true
+        },
+        {
+          "id": "scifi",
+          "type": "toggle",
+          "label": "Sci-Fi Romreiser",
+          "description": "Interstellar, Gravity, The Martian, 2001: A Space Odyssey",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

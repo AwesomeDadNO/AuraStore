@@ -1,0 +1,45 @@
+{
+  "id": "org.community.saktetvambient",
+  "name": "Sakte-TV & Ambient",
+  "version": "1.0.0",
+  "description": "Nyt roen på TV-skjermen: Bergensbanen minutt for minutt, knitrende peisbål, storslått naturkunst og nattens jordklode.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "saktetvambient_movies",
+      "name": "Sakte-TV & Ambient Movies"
+    },
+    {
+      "type": "series",
+      "id": "saktetvambient_series",
+      "name": "Sakte-TV & Ambient Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "saktetvambient",
+      "title": "Sakte-TV & Ambient",
+      "icon": "tv",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/SakteTvAmbient/catalogs.json",
+      "order": 49
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/SakteTvAmbient/settings.json"
+    }
+  }
+}
