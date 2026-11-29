@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "kind": "builtin-module",
+      "id": "aura.home",
+      "requires": [
+        "auracore"
+      ]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "no.aura.streams",
+      "name": "AuraStreams",
+      "version": "1.0.0",
+      "description": "Modulær flerkildeløser for film og serier med Debrid-akselerasjon, 7s timeout og TV-fargetilpasning.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AuraStreams/manifest.json"
+    },
+    {
+      "kind": "json-plugin",
+      "id": "no.aura.store.open-films",
+      "name": "Open Films",
+      "version": "1.0.0",
+      "description": "Demonstrasjonskilder for åpne filmer (Big Buck Bunny, m.m.).",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/OpenFilms/manifest.json"
+    }
+  ]
+}

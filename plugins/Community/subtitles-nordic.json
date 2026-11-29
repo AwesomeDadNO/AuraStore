@@ -1,0 +1,25 @@
+{
+  "id": "com.community.subtitles-nor",
+  "name": "Nordic Subtitles",
+  "version": "1.0.0",
+  "description": "Automatisk nedlasting av norske og nordiske undertekster.",
+  "resources": [
+    {
+      "name": "subtitles",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "idPrefixes": [
+        "tt"
+      ]
+    }
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ]
+}

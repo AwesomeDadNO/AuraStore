@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "no.aura.store.open-films",
+  "version": "1.0.0",
+  "name": "Open Films",
+  "publisher": "AuraSystems",
+  "description": "Demonstrasjonskilder for åpne filmer (Big Buck Bunny, m.m.).",
+  "capabilities": {
+    "streams": {
+      "path": "/v1/streams",
+      "mediaTypes": [
+        "movie"
+      ],
+      "idNamespaces": [
+        "tmdb"
+      ],
+      "mediaOrigins": [
+        "https://media.w3.org"
+      ]
+    }
+  }
+}

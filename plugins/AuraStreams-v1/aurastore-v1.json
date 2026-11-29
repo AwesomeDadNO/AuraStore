@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "no.aura.streams",
+  "version": "1.0.0",
+  "name": "AuraStreams",
+  "publisher": "AuraSystems",
+  "description": "Modulær flerkildeløser for film og serier med Debrid-akselerasjon, 7s timeout og TV-fargetilpasning.",
+  "capabilities": {
+    "streams": {
+      "path": "/v1/streams",
+      "mediaTypes": [
+        "movie",
+        "episode"
+      ],
+      "idNamespaces": [
+        "tmdb",
+        "imdb"
+      ],
+      "mediaOrigins": [
+        "https://raw.githubusercontent.com"
+      ]
+    }
+  }
+}

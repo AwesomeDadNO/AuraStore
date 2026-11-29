@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraStore – Plugin-katalog for AuraBox & AuraOS</title>
+  <meta name="description" content="Offisiell plugin-katalog og utvidelseshub for AuraBox og AuraOS. Utforsk offisielle og community-lagde strømmeløsere, undertekster og verktøy.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0D12'/><circle cx='50' cy='50' r='32' fill='%23FF7A00'/></svg>">
+  <style>
+    :root {
+      --bg-canvas: #0B0D12;
+      --bg-card: #161B22;
+      --bg-card-hover: #1C232D;
+      --accent: #FF7A00;
+      --accent-hover: #FF8F26;
+      --success: #22C55E;
+      --border: #262D38;
+      --border-focus: #FF7A00;
+      --text-main: #EEF3F5;
+      --text-muted: #8A9BA1;
+      --pill-bg: #2B2D2F;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* HEADER */
+    header {
+      background: rgba(11, 13, 18, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 16px 24px;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .brand-logo {
+      width: 32px;
+      height: 32px;
+      background: var(--accent);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      color: #0B0D12;
+      font-size: 18px;
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .brand-badge {
+      background: var(--pill-bg);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--accent);
+    }
+
+    .btn-github {
+      background: #21262D;
+      color: var(--text-main);
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-github:hover {
+      background: #30363D;
+      border-color: var(--text-muted);
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      flex: 1;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 40px 0 60px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    /* TABS */
+    .tab-bar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .tab-btn {
+      background: var(--pill-bg);
+      color: var(--text-muted);
+      border: none;
+      padding: 10px 22px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn:hover {
+      color: var(--text-main);
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #0B0D12;
+    }
+
+    /* GRID & CARDS */
+    .plugin-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 24px;
+      margin-bottom: 60px;
+    }
+
+    .plugin-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .plugin-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+
+    .card-top {
+      margin-bottom: 16px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .badge-official {
+      background: rgba(34, 197, 94, 0.15);
+      color: var(--success);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .badge-community {
+      background: rgba(255, 122, 0, 0.15);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .card-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .card-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      background: #0F141C;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    .url-box {
+      background: #0B0D12;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: monospace;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      word-break: break-all;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s;
+      border: 1px solid transparent;
+      flex: 1;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0B0D12;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--pill-bg);
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #36393C;
+    }
+
+    /* SUBMIT SECTION */
+    .submit-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px;
+      max-width: 800px;
+      margin: 0 auto 60px;
+    }
+
+    .submit-section h2 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    .submit-section p {
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      font-size: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .form-control {
+      width: 100%;
+      background: #0B0D12;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      color: var(--text-main);
+      font-size: 14px;
+      transition: border-color 0.2s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    textarea.form-control {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    /* MODAL */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 480px;
+      width: 100%;
+      padding: 28px;
+      position: relative;
+      text-align: center;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px; right: 16px;
+      background: none; border: none;
+      color: var(--text-muted);
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .qr-container {
+      background: white;
+      padding: 16px;
+      border-radius: 12px;
+      display: inline-block;
+      margin: 20px 0;
+    }
+
+    /* TOAST */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--accent);
+      color: #0B0D12;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.2s;
+      z-index: 2000;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 24px;
+      background: #07090C;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-logo">A</div>
+        <span class="brand-title">AuraStore</span>
+        <span class="brand-badge">Catalog</span>
+      </a>
+      <nav>
+        <a href="#official" class="active">Offisielle</a>
+        <a href="#community">Community</a>
+        <a href="#submit">Send inn plugin</a>
+        <a href="https://github.com/AwesomeDadNO/AuraStore" target="_blank" class="btn-github">
+          <svg height="16" width="16" viewBox="0 0 16 16" fill="currentColor">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+          </svg>
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Katalog & plugins for <span>AuraBox</span></h1>
+      <p>Installer modulære utvidelser direkte på din Google TV, Android TV eller desktop over sikker HTTPS.</p>
+
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="filterPlugins('all')">Alle utvidelser</button>
+        <button class="tab-btn" onclick="filterPlugins('official')">Offisielle</button>
+        <button class="tab-btn" onclick="filterPlugins('community')">Community</button>
+      </div>
+    </section>
+
+    <!-- PLUGINS GRID -->
+    <div class="plugin-grid" id="pluginGrid">
+
+      <!-- AURASTREAMS -->
+      <div class="plugin-card" data-category="official">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">AuraStreams</h3>
+            <span class="badge-official">✓ Offisiell</span>
+          </div>
+          <p class="card-desc">
+            Modulær flerkildeløser for film og serier. Utfører parallelle oppslag med 7 sekunders tidsavbrudd, Debrid-akselerasjon og TV-fargetilpasning (Samsung HDR10-fiks).
+          </p>
+          <div class="card-tags">
+            <span class="tag">v1.0.0</span>
+            <span class="tag">4K UHD</span>
+            <span class="tag">Debrid</span>
+            <span class="tag">AuraStore JSON v1</span>
+          </div>
+          <div class="url-box" id="url-aurastreams">
+            https://awesomedadno.github.io/AuraStore/plugins/AuraStreams-v1/manifest.json
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" onclick="copyManifest('https://awesomedadno.github.io/AuraStore/plugins/AuraStreams-v1/manifest.json')">Kopier URL</button>
+          <button class="btn btn-secondary" onclick="showQR('AuraStreams', 'https://awesomedadno.github.io/AuraStore/plugins/AuraStreams-v1/manifest.json')">Vis QR</button>
+          <a href="plugins/AuraStreams-v1/manifest.json" target="_blank" class="btn btn-secondary">JSON</a>
+        </div>
+      </div>
+
+      <!-- OPEN FILMS -->
+      <div class="plugin-card" data-category="official">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Open Films</h3>
+            <span class="badge-official">✓ Offisiell</span>
+          </div>
+          <p class="card-desc">
+            Demonstrasjonsplugin for frie og åpent lisensierte filmer (Big Buck Bunny, m.m.). Perfekt for testing av nettverk, oppløsning og avspilling.
+          </p>
+          <div class="card-tags">
+            <span class="tag">v1.0.0</span>
+            <span class="tag">Demo</span>
+            <span class="tag">Creative Commons</span>
+          </div>
+          <div class="url-box" id="url-openfilms">
+            https://awesomedadno.github.io/AuraStore/catalog.json
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" onclick="copyManifest('https://awesomedadno.github.io/AuraStore/catalog.json')">Kopier URL</button>
+          <button class="btn btn-secondary" onclick="showQR('Open Films', 'https://awesomedadno.github.io/AuraStore/catalog.json')">Vis QR</button>
+          <a href="catalog.json" target="_blank" class="btn btn-secondary">JSON</a>
+        </div>
+      </div>
+
+      <!-- COMMUNITY: NORDIC SUBTITLES -->
+      <div class="plugin-card" data-category="community">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Nordic Subtitles</h3>
+            <span class="badge-community">Community</span>
+          </div>
+          <p class="card-desc">
+            Automatisk nedlasting av norske, svenske og danske undertekster synkronisert med avspillingen i AuraBox.
+          </p>
+          <div class="card-tags">
+            <span class="tag">v1.0.0</span>
+            <span class="tag">Subtitles</span>
+            <span class="tag">Norsk</span>
+          </div>
+          <div class="url-box">
+            https://awesomedadno.github.io/AuraStore/community-catalog.json
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" onclick="copyManifest('https://awesomedadno.github.io/AuraStore/community-catalog.json')">Kopier URL</button>
+          <button class="btn btn-secondary" onclick="showQR('Nordic Subtitles', 'https://awesomedadno.github.io/AuraStore/community-catalog.json')">Vis QR</button>
+        </div>
+      </div>
+
+      <!-- COMMUNITY: TRAILERS 4K -->
+      <div class="plugin-card" data-category="community">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Cinema Trailers 4K</h3>
+            <span class="badge-community">Community</span>
+          </div>
+          <p class="card-desc">
+            Viser offisielle kinotrailere i 4K UHD rett fra filmdetaljsiden før du velger å starte hovedfilmen.
+          </p>
+          <div class="card-tags">
+            <span class="tag">v1.1.0</span>
+            <span class="tag">Trailers</span>
+            <span class="tag">4K</span>
+          </div>
+          <div class="url-box">
+            https://awesomedadno.github.io/AuraStore/community-catalog.json
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-primary" onclick="copyManifest('https://awesomedadno.github.io/AuraStore/community-catalog.json')">Kopier URL</button>
+          <button class="btn btn-secondary" onclick="showQR('Cinema Trailers 4K', 'https://awesomedadno.github.io/AuraStore/community-catalog.json')">Vis QR</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SUBMIT SECTION -->
+    <section class="submit-section" id="submit">
+      <h2>Send inn en Community Plugin</h2>
+      <p>Har du bygget en plugin for AuraStore? Send den inn her for å få den lagt til i det offisielle community-registeret.</p>
+
+      <form id="submitForm" onsubmit="handlePluginSubmit(event)">
+        <div class="form-group">
+          <label for="pluginId">Plugin ID (omvendt domenenavn, f.eks. com.dittnavn.plugin)</label>
+          <input type="text" id="pluginId" class="form-control" placeholder="com.eksempel.minplugin" required pattern="[a-z0-9]+(\.[a-z0-9_-]+)+">
+        </div>
+
+        <div class="form-group">
+          <label for="pluginName">Navn på utvidelsen</label>
+          <input type="text" id="pluginName" class="form-control" placeholder="f.eks. Min Medieløser" required maxlength="80">
+        </div>
+
+        <div class="form-group">
+          <label for="manifestUrl">Offentlig HTTPS-lenke til manifest.json</label>
+          <input type="url" id="manifestUrl" class="form-control" placeholder="https://dittdomene.com/manifest.json" required>
+        </div>
+
+        <div class="form-group">
+          <label for="category">Kategori</label>
+          <select id="category" class="form-control">
+            <option value="video">Strømmer & Video</option>
+            <option value="subtitles">Undertekster</option>
+            <option value="metadata">Metadata & Scrapers</option>
+            <option value="other">Annet</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Kort beskrivelse</label>
+          <textarea id="description" class="form-control" placeholder="Hva gjør denne pluginen? Hvilke formater støttes?" required maxlength="300"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px; font-size: 15px;">
+          Send inn via GitHub Issue / Pull Request
+        </button>
+      </form>
+    </section>
+
+  </div>
+
+  <!-- QR MODAL -->
+  <div class="modal-overlay" id="qrModal" onclick="closeQR(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeQR()">&times;</button>
+      <h3 id="qrTitle" style="margin-bottom: 6px;">Skann med mobil eller TV</h3>
+      <p style="color: var(--text-muted); font-size: 13px;">Skann QR-koden for å åpne eller importere manifest-lenken.</p>
+
+      <div class="qr-container">
+        <img id="qrImage" src="" alt="QR Code" width="220" height="220">
+      </div>
+
+      <div class="url-box" id="qrUrlText" style="text-align: left;"></div>
+      <button class="btn btn-primary" onclick="copyCurrentQRUrl()">Kopier lenke</button>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast">Kopiert til utklippstavle!</div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: gap: 16px;">
+      <div>
+        <strong>AuraStore</strong> &copy; 2026 AuraSystems. Bygget for AuraBox & AuraOS.
+      </div>
+      <div>
+        <a href="catalog.json" target="_blank">Katalog-API</a> &middot;
+        <a href="https://github.com/AwesomeDadNO/AuraStore" target="_blank">GitHub Repository</a> &middot;
+        <a href="plugins/AuraStreams-v1/README.md" target="_blank">Utviklerdok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copyManifest(url) {
+      navigator.clipboard.writeText(url).then(() => {
+        showToast("Kopiert til utklippstavle!");
+      }).catch(() => {
+        prompt("Kopier denne lenken:", url);
+      });
+    }
+
+    let currentQRUrl = "";
+
+    function showQR(title, url) {
+      currentQRUrl = url;
+      document.getElementById('qrTitle').innerText = title;
+      document.getElementById('qrUrlText').innerText = url;
+      // Generer QR-kode via api.qrserver.com
+      document.getElementById('qrImage').src = 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=' + encodeURIComponent(url);
+      document.getElementById('qrModal').style.display = 'flex';
+    }
+
+    function closeQR() {
+      document.getElementById('qrModal').style.display = 'none';
+    }
+
+    function copyCurrentQRUrl() {
+      copyManifest(currentQRUrl);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.innerText = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+
+    function filterPlugins(category) {
+      const buttons = document.querySelectorAll('.tab-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      const cards = document.querySelectorAll('.plugin-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function handlePluginSubmit(e) {
+      e.preventDefault();
+      const id = document.getElementById('pluginId').value;
+      const name = document.getElementById('pluginName').value;
+      const url = document.getElementById('manifestUrl').value;
+      const category = document.getElementById('category').value;
+      const desc = document.getElementById('description').value;
+
+      const issueTitle = encodeURIComponent(`[Community Plugin]: ${name} (${id})`);
+      const issueBody = encodeURIComponent(`### Ny Community Plugin Innsending\n\n` +
+        `- **Navn:** ${name}\n` +
+        `- **Plugin ID:** \`${id}\`\n` +
+        `- **Manifest URL:** ${url}\n` +
+        `- **Kategori:** ${category}\n` +
+        `- **Beskrivelse:**\n${desc}\n\n` +
+        `---\n*Sendt inn via AuraStore web-katalogen*`
+      );
+
+      const githubIssueUrl = `https://github.com/AwesomeDadNO/AuraStore/issues/new?title=${issueTitle}&body=${issueBody}`;
+      window.open(githubIssueUrl, '_blank');
+      showToast("Åpner GitHub for innsending...");
+    }
+  </script>
+</body>
+</html>

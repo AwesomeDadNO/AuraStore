@@ -1,0 +1,23 @@
+{
+  "id": "com.community.trailers",
+  "name": "Cinema Trailers 4K",
+  "version": "1.1.0",
+  "description": "Spill av kino-trailere i ekte 4K før filmen starter.",
+  "resources": [
+    {
+      "name": "stream",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "tt"
+      ]
+    }
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ]
+}
