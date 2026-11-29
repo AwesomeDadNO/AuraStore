@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "notice": "Konfigurer dine True Crime & Dokueliten innstillinger.",
+  "notice": "Configure your True Crime & Dokueliten settings.",
   "sections": [
     {
       "id": "display",
-      "title": "Visningsinnstillinger",
-      "description": "Konfigurer visning og antall titler per kategori.",
+      "title": "Display Settings",
+      "description": "Configure display options and title limits per shelf.",
       "fields": [
         {
           "id": "enabled",
           "type": "toggle",
-          "label": "Aktiver Dokumentar",
-          "description": "Vis Dokumentar i hovedmenyen",
+          "label": "Enable True Crime & Dokueliten",
+          "description": "Show True Crime & Dokueliten in the main navigation",
           "value": true
         },
         {
           "id": "limit_per_row",
           "type": "select",
-          "label": "Antall titler per linje",
-          "description": "Velg hvor mange titler som skal vises per kategori",
+          "label": "Titles per row",
+          "description": "Select how many titles to display per category shelf",
           "value": "25",
           "options": [
             {
               "value": "25",
-              "label": "25 titler (standard)"
+              "label": "25 titles (default)"
             },
             {
               "value": "50",
-              "label": "50 titler"
+              "label": "50 titles"
             },
             {
               "value": "100",
-              "label": "Alle titler"
+              "label": "All titles"
             }
           ]
         }
@@ -39,42 +39,42 @@
     },
     {
       "id": "categories",
-      "title": "Kategorier",
-      "description": "Velg hvilke dokumentarkategorier du vil vise på siden.",
+      "title": "Categories",
+      "description": "Select which category shelves to display on the page.",
       "fields": [
         {
           "id": "nature",
           "type": "toggle",
-          "label": "Natur & Planet i verdensklasse",
-          "description": "Planet Earth, Blue Planet, Frozen Planet, Our Planet m.fl.",
+          "label": "World-Class Nature & Wildlife",
+          "description": "Planet Earth, Blue Planet, Frozen Planet, Our Planet and more.",
           "value": true
         },
         {
           "id": "crime",
           "type": "toggle",
-          "label": "Ekte Krim (True Crime)",
-          "description": "Making a Murderer, The Jinx, Tiger King, Ted Bundy, Night Stalker m.fl.",
+          "label": "True Crime & Investigations",
+          "description": "Making a Murderer, The Jinx, Tiger King, Ted Bundy, Night Stalker and more.",
           "value": true
         },
         {
           "id": "history",
           "type": "toggle",
-          "label": "Historie & Krig i farger",
-          "description": "WWII in Colour, The Vietnam War, Apocalypse, Turning Point m.fl.",
+          "label": "History & War in Colour",
+          "description": "WWII in Colour, The Vietnam War, Apocalypse, Turning Point and more.",
           "value": true
         },
         {
           "id": "scandals",
           "type": "toggle",
-          "label": "Svindlere, Kulter & Skandaler",
-          "description": "The Tinder Swindler, FYRE, The Social Dilemma, Wild Wild Country m.fl.",
+          "label": "Con Artists, Cults & Scandals",
+          "description": "The Tinder Swindler, FYRE, The Social Dilemma, Wild Wild Country and more.",
           "value": true
         },
         {
           "id": "sports",
           "type": "toggle",
-          "label": "Sport & Menneskelige Triumfer",
-          "description": "The Last Dance, F1: Drive to Survive, Free Solo, 14 Peaks, Senna m.fl.",
+          "label": "Sports & Human Triumphs",
+          "description": "The Last Dance, F1: Drive to Survive, Free Solo, 14 Peaks, Senna and more.",
           "value": true
         }
       ]

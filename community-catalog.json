@@ -13,11 +13,11 @@
     },
     {
       "id": "org.community.saktetvambient",
-      "name": "Sakte-TV & Ambient",
+      "name": "Slow TV & Ambient",
       "version": "1.0.0",
       "publisher": "Aura Community",
       "badge": "Community",
-      "description": "Nyt roen på TV-skjermen: Bergensbanen minutt for minutt, knitrende peisbål, storslått naturkunst og nattens jordklode.",
+      "description": "Unwind and relax on your TV: The Bergen Railway minute by minute, crackling fireplace, majestic nature art, and night-time Earth.",
       "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/SakteTvAmbient/manifest.json"
     },
     {
@@ -58,11 +58,11 @@
     },
     {
       "id": "org.community.nordichub",
-      "name": "Nordisk Krim & Drama",
+      "name": "Nordic Crime & Drama",
       "version": "1.0.0",
       "publisher": "Aura Community",
       "badge": "Community",
-      "description": "Det ypperste av norsk og skandinavisk underholdning: Nordic Noir, norske dramasuksesser, storfilmer og humorklassikere.",
+      "description": "The finest Nordic and Scandinavian entertainment: Nordic Noir, acclaimed dramas, historic blockbusters, and beloved comedy classics.",
       "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/NordicHub/manifest.json"
     },
     {
@@ -134,7 +134,7 @@
       "version": "1.0.0",
       "publisher": "Aura Community",
       "badge": "Community",
-      "description": "Trending filmer og serier på Netflix, HBO Max, Disney+, Apple TV+ og Prime Video.",
+      "description": "Trending movies and series on Netflix, HBO Max, Disney+, Apple TV+ and Prime Video.",
       "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StreamingCatalogs/manifest.json"
     },
     {

@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "notice": "Konfigurer dine strømmetjenester og visningsinnstillinger.",
+  "notice": "Configure your Streaming Catalogs settings.",
   "sections": [
     {
       "id": "display",
-      "title": "Visningsinnstillinger",
-      "description": "Konfigurer antall titler og visning per tjeneste.",
+      "title": "Display Settings",
+      "description": "Configure display options and title limits per shelf.",
       "fields": [
         {
           "id": "enabled",
           "type": "toggle",
-          "label": "Aktiver Streaming Catalogs",
-          "description": "Vis Streaming i hovedmenyen",
+          "label": "Enable Streaming Catalogs",
+          "description": "Show Streaming Catalogs in the main navigation",
           "value": true
         },
         {
           "id": "limit_per_row",
           "type": "select",
-          "label": "Antall titler per linje",
-          "description": "Velg hvor mange titler som skal vises per strømmetjeneste",
+          "label": "Titles per row",
+          "description": "Select how many titles to display per category shelf",
           "value": "25",
           "options": [
             {
               "value": "25",
-              "label": "25 titler (standard)"
+              "label": "25 titles (default)"
             },
             {
               "value": "50",
-              "label": "50 titler"
+              "label": "50 titles"
             },
             {
               "value": "100",
-              "label": "100 titler"
+              "label": "All titles"
             }
           ]
         }
@@ -39,42 +39,42 @@
     },
     {
       "id": "services",
-      "title": "Strømmetjenester",
-      "description": "Slå av eller på tjenestene du abonnerer på eller vil se trending-innhold fra.",
+      "title": "Streaming Services",
+      "description": "Toggle the streaming services you want to see trending content from.",
       "fields": [
         {
           "id": "netflix",
           "type": "toggle",
           "label": "Netflix",
-          "description": "Topplister og trending fra Netflix",
+          "description": "Top charts and trending titles on Netflix",
           "value": true
         },
         {
           "id": "hbomax",
           "type": "toggle",
           "label": "HBO Max",
-          "description": "Topplister og trending fra HBO Max",
+          "description": "Top charts and trending titles on HBO Max",
           "value": true
         },
         {
           "id": "disney",
           "type": "toggle",
           "label": "Disney+",
-          "description": "Topplister og trending fra Disney+",
+          "description": "Top charts and trending titles on Disney+",
           "value": true
         },
         {
           "id": "appletv",
           "type": "toggle",
           "label": "Apple TV+",
-          "description": "Topplister og trending fra Apple TV+",
+          "description": "Top charts and trending titles on Apple TV+",
           "value": true
         },
         {
           "id": "prime",
           "type": "toggle",
           "label": "Prime Video",
-          "description": "Topplister og trending fra Amazon Prime Video",
+          "description": "Top charts and trending titles on Amazon Prime Video",
           "value": true
         }
       ]

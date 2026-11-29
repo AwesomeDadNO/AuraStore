@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "notice": "Konfigurer dine Sakte-TV & Ambient innstillinger.",
+  "notice": "Configure your Sakte-TV & Ambient settings.",
   "sections": [
     {
       "id": "display",
-      "title": "Visningsinnstillinger",
-      "description": "Konfigurer visning og antall titler per kategori.",
+      "title": "Display Settings",
+      "description": "Configure display options and title limits per shelf.",
       "fields": [
         {
           "id": "enabled",
           "type": "toggle",
-          "label": "Aktiver Sakte-TV & Ambient",
-          "description": "Vis Sakte-TV & Ambient i hovedmenyen",
+          "label": "Enable Sakte-TV & Ambient",
+          "description": "Show Sakte-TV & Ambient in the main navigation",
           "value": true
         },
         {
           "id": "limit_per_row",
           "type": "select",
-          "label": "Antall titler per linje",
-          "description": "Velg hvor mange titler som skal vises per kategori",
+          "label": "Titles per row",
+          "description": "Select how many titles to display per category shelf",
           "value": "25",
           "options": [
             {
               "value": "25",
-              "label": "25 titler (standard)"
+              "label": "25 titles (default)"
             },
             {
               "value": "50",
-              "label": "50 titler"
+              "label": "50 titles"
             },
             {
               "value": "100",
-              "label": "Alle titler"
+              "label": "All titles"
             }
           ]
         }
@@ -39,8 +39,8 @@
     },
     {
       "id": "categories",
-      "title": "Kategorier",
-      "description": "Velg hvilke kategorier du vil vise på siden.",
+      "title": "Categories",
+      "description": "Select which category shelves to display on the page.",
       "fields": [
         {
           "id": "trains",
@@ -52,15 +52,15 @@
         {
           "id": "fireplace",
           "type": "toggle",
-          "label": "Knitrende Peis & Ro",
-          "description": "Peisbål i 4K med ekte knitring",
+          "label": "Crackling Fireplace & Serenity",
+          "description": "4K soothing Birchwood fireplace and ambient burning logs.",
           "value": true
         },
         {
           "id": "nature",
           "type": "toggle",
-          "label": "Naturkunst & Planet Earth (Ambient)",
-          "description": "Moving Art, National Parks, Night on Earth",
+          "label": "Nature Art & Ambient Earth",
+          "description": "Moving Art by Louie Schwartzberg, National Parks, and Night on Earth.",
           "value": true
         }
       ]

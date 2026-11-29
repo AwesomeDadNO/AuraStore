@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "notice": "Konfigurer dine Master Directors innstillinger.",
+  "notice": "Configure your Master Directors settings.",
   "sections": [
     {
       "id": "display",
-      "title": "Visningsinnstillinger",
-      "description": "Konfigurer visning og antall titler per kategori.",
+      "title": "Display Settings",
+      "description": "Configure display options and title limits per shelf.",
       "fields": [
         {
           "id": "enabled",
           "type": "toggle",
-          "label": "Aktiver Master Directors",
-          "description": "Vis Master Directors i hovedmenyen",
+          "label": "Enable Master Directors",
+          "description": "Show Master Directors in the main navigation",
           "value": true
         },
         {
           "id": "limit_per_row",
           "type": "select",
-          "label": "Antall titler per linje",
-          "description": "Velg hvor mange titler som skal vises per regissør",
+          "label": "Titles per row",
+          "description": "Select how many titles to display per category shelf",
           "value": "25",
           "options": [
             {
               "value": "25",
-              "label": "25 titler (standard)"
+              "label": "25 titles (default)"
             },
             {
               "value": "50",
-              "label": "50 titler"
+              "label": "50 titles"
             },
             {
               "value": "100",
-              "label": "Alle titler"
+              "label": "All titles"
             }
           ]
         }
@@ -39,42 +39,42 @@
     },
     {
       "id": "directors",
-      "title": "Regissører",
-      "description": "Velg hvilke regissørsamlinger du vil vise på siden.",
+      "title": "Directors",
+      "description": "Select which director collections to display on the page.",
       "fields": [
         {
           "id": "nolan",
           "type": "toggle",
           "label": "Christopher Nolan",
-          "description": "Oppenheimer, Interstellar, Inception, The Prestige, Dunkirk m.fl.",
+          "description": "Oppenheimer, Interstellar, Inception, The Prestige, Dunkirk and more.",
           "value": true
         },
         {
           "id": "villeneuve",
           "type": "toggle",
           "label": "Denis Villeneuve",
-          "description": "Dune 1 & 2, Blade Runner 2049, Arrival, Sicario, Prisoners m.fl.",
+          "description": "Dune 1 & 2, Blade Runner 2049, Arrival, Sicario, Prisoners and more.",
           "value": true
         },
         {
           "id": "tarantino",
           "type": "toggle",
           "label": "Quentin Tarantino",
-          "description": "Pulp Fiction, Inglourious Basterds, Django Unchained, Kill Bill m.fl.",
+          "description": "Pulp Fiction, Inglourious Basterds, Django Unchained, Kill Bill and more.",
           "value": true
         },
         {
           "id": "fincher",
           "type": "toggle",
           "label": "David Fincher",
-          "description": "Fight Club, Se7en, Zodiac, Gone Girl, The Social Network m.fl.",
+          "description": "Fight Club, Se7en, Zodiac, Gone Girl, The Social Network and more.",
           "value": true
         },
         {
           "id": "scorsese",
           "type": "toggle",
           "label": "Martin Scorsese",
-          "description": "GoodFellas, The Wolf of Wall Street, The Departed, Taxi Driver, Casino m.fl.",
+          "description": "GoodFellas, The Wolf of Wall Street, The Departed, Taxi Driver, Casino and more.",
           "value": true
         }
       ]

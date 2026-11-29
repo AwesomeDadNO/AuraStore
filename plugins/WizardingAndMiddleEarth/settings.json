@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "notice": "Konfigurer dine Wizarding World & Middle-earth innstillinger.",
+  "notice": "Configure your Wizarding World & Middle-earth settings.",
   "sections": [
     {
       "id": "display",
-      "title": "Visningsinnstillinger",
-      "description": "Konfigurer visning og antall titler per kategori.",
+      "title": "Display Settings",
+      "description": "Configure display options and title limits per shelf.",
       "fields": [
         {
           "id": "enabled",
           "type": "toggle",
-          "label": "Aktiver Fantasy Legends",
-          "description": "Vis Wizarding World & Middle-earth i hovedmenyen",
+          "label": "Enable Wizarding World & Middle-earth",
+          "description": "Show Wizarding World & Middle-earth in the main navigation",
           "value": true
         },
         {
           "id": "limit_per_row",
           "type": "select",
-          "label": "Antall titler per linje",
-          "description": "Velg hvor mange titler som skal vises per saga/kategori",
+          "label": "Titles per row",
+          "description": "Select how many titles to display per category shelf",
           "value": "25",
           "options": [
             {
               "value": "25",
-              "label": "25 titler (standard)"
+              "label": "25 titles (default)"
             },
             {
               "value": "50",
-              "label": "50 titler"
+              "label": "50 titles"
             },
             {
               "value": "100",
-              "label": "Alle titler"
+              "label": "All titles"
             }
           ]
         }
@@ -39,42 +39,42 @@
     },
     {
       "id": "universes",
-      "title": "Universer og sagaer",
-      "description": "Velg hvilke fantasy-sagaer du vil vise i katalogen din.",
+      "title": "Universes & Sagas",
+      "description": "Select which fantasy sagas to display in your catalog.",
       "fields": [
         {
           "id": "harry_potter",
           "type": "toggle",
-          "label": "Harry Potter (År 1–7)",
-          "description": "Alle 8 Harry Potter-filmene samt jubileumsspesialer og programmer",
+          "label": "Harry Potter (Years 1–7)",
+          "description": "All 8 Harry Potter movies, reunion specials, and companion features.",
           "value": true
         },
         {
           "id": "fantastic_beasts",
           "type": "toggle",
-          "label": "Fantastic Beasts Sagaen",
-          "description": "Fantastic Beasts 1–3 og magizoologiske eventyr",
+          "label": "Fantastic Beasts Saga",
+          "description": "Fantastic Beasts 1–3 and magizoology adventures.",
           "value": true
         },
         {
           "id": "lotr",
           "type": "toggle",
-          "label": "The Lord of the Rings (Ringenes Herre)",
-          "description": "Ringenes brorskap, To tårn, Atter en konge og Krigen om Rohirrim",
+          "label": "The Lord of the Rings",
+          "description": "The Fellowship of the Ring, The Two Towers, The Return of the King, and The War of the Rohirrim.",
           "value": true
         },
         {
           "id": "hobbit",
           "type": "toggle",
-          "label": "The Hobbit Trilogien",
-          "description": "En uventet reise, Smaugs ødemark og Femhærerslaget",
+          "label": "The Hobbit Trilogy",
+          "description": "An Unexpected Journey, The Desolation of Smaug, and The Battle of the Five Armies.",
           "value": true
         },
         {
           "id": "lore",
           "type": "toggle",
           "label": "The Rings of Power & Middle-earth Lore",
-          "description": "Maktens ringer, animerte klassikere og Tolkien-biopic",
+          "description": "The Rings of Power, animated classics, and Tolkien biographical films.",
           "value": true
         }
       ]

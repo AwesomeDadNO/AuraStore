@@ -1,173 +1,173 @@
 {
- "description": "Explore the cosmos: Real-life Apollo missions, Space Shuttle history, deep space exploration, and sci-fi space epics.",
- "items": [
-  {
-   "id": "tmdb:549559",
-   "title": "Apollo 11",
-   "type": "movie",
-   "group": "Romfartens Historie & Apollo",
-   "year": "2019",
-   "rating": 7.9,
-   "description": "A look at the Apollo 11 mission to land on the moon led by commander Neil Armstrong and pilot Buzz Aldrin.",
-   "poster": "https://image.tmdb.org/t/p/w500/woLMRroHyoTGoXyxdEeBJEYBFtu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/el4j0LHk56uH6ErE5FZu2x5UJx8.jpg",
-   "hero": true
-  },
-  {
-   "id": "tmdb:87917",
-   "title": "For All Mankind",
-   "type": "tv",
-   "group": "Romfartens Historie & Apollo",
-   "year": "2019",
-   "rating": 7.8,
-   "description": "Explore an aspirational world where NASA and the space program remained a priority and a focal point of our hopes and dreams as...",
-   "poster": "https://image.tmdb.org/t/p/w500/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/9OQ5BIITkJwRJo9JA6AlCfJIGBQ.jpg"
-  },
-  {
-   "id": "tmdb:369972",
-   "title": "First Man",
-   "type": "movie",
-   "group": "Romfartens Historie & Apollo",
-   "year": "2018",
-   "rating": 7.0,
-   "description": "A look at the life of the astronaut, Neil Armstrong, and the legendary space mission that led him to become the first man to wa...",
-   "poster": "https://image.tmdb.org/t/p/w500/i91mfvFcPPlaegcbOyjGgiWfZzh.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/jrudoaXcoLyHRPdolyOGemXgPEs.jpg"
-  },
-  {
-   "id": "tmdb:568",
-   "title": "Apollo 13",
-   "type": "movie",
-   "group": "Romfartens Historie & Apollo",
-   "year": "1995",
-   "rating": 7.5,
-   "description": "The true story of technical troubles that scuttle the Apollo 13 lunar mission in 1970, risking the lives of astronaut Jim Lovel...",
-   "poster": "https://image.tmdb.org/t/p/w500/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg"
-  },
-  {
-   "id": "tmdb:9549",
-   "title": "The Right Stuff",
-   "type": "movie",
-   "group": "Romfartens Historie & Apollo",
-   "year": "1983",
-   "rating": 7.4,
-   "description": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the r...",
-   "poster": "https://image.tmdb.org/t/p/w500/htEr0vyHbU7FMr8qvTguTmaTvES.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/jPdRlbRBHGl2POLLk6Oylbav7ac.jpg"
-  },
-  {
-   "id": "tmdb:58474",
-   "title": "Cosmos",
-   "type": "tv",
-   "group": "Dyprommet & Kosmos",
-   "year": "2014",
-   "rating": 8.5,
-   "description": "Famed astrophysicist Neil deGrasse Tyson provides clarity for the vision of the cosmos as he voyages across the universe with n...",
-   "poster": "https://image.tmdb.org/t/p/w500/5o07ps0QZ0bNoRYxTn9cPdRWlUu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/2Nwbv0hrN8sThLvgooShcPqmFrO.jpg",
-   "hero": true
-  },
-  {
-   "id": "tmdb:950445",
-   "title": "Return to Space",
-   "type": "movie",
-   "group": "Dyprommet & Kosmos",
-   "year": "2022",
-   "rating": 6.6,
-   "description": "The inspirational rise of SpaceX as well as Elon Musk's two-decade effort to resurrect America’s space travel ambitions.",
-   "poster": "https://image.tmdb.org/t/p/w500/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/iCyvdh5LSjLBp9shd1dFmLLMqhs.jpg"
-  },
-  {
-   "id": "tmdb:108298",
-   "title": "Challenger: The Final Flight",
-   "type": "tv",
-   "group": "Dyprommet & Kosmos",
-   "year": "2020",
-   "rating": 7.2,
-   "description": "Engineers, officials and the crew members' families provide their perspective on the 1986 Space Shuttle Challenger disaster and...",
-   "poster": "https://image.tmdb.org/t/p/w500/nJqCgP3vzu79mtf3i51Dv2B20Oy.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/xq7Ptqf7GX9BAXamONFzOPOR6Op.jpg"
-  },
-  {
-   "id": "tmdb:68427",
-   "title": "Mars",
-   "type": "tv",
-   "group": "Dyprommet & Kosmos",
-   "year": "2016",
-   "rating": 7.1,
-   "description": "The maiden crew of the Daedalus spacecraft must push itself to the brink of human capability in order to successfully establish...",
-   "poster": "https://image.tmdb.org/t/p/w500/xlT7aBrVqrRVnlaHQLCW12q3NK9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/mFeMpWfNj5PdUI2DGhaWDIWRIkU.jpg"
-  },
-  {
-   "id": "tmdb:157336",
-   "title": "Interstellar",
-   "type": "movie",
-   "group": "Sci-Fi Romreiser",
-   "year": "2014",
-   "rating": 8.5,
-   "description": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space tr...",
-   "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
-   "hero": true
-  },
-  {
-   "id": "tmdb:49047",
-   "title": "Gravity",
-   "type": "movie",
-   "group": "Sci-Fi Romreiser",
-   "year": "2013",
-   "rating": 7.2,
-   "description": "Dr Ryan Stone, an engineer on her first space mission, and Matt Kowalski, an astronaut on his final expedition, have to survive...",
-   "poster": "https://image.tmdb.org/t/p/w500/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg"
-  },
-  {
-   "id": "tmdb:286217",
-   "title": "The Martian",
-   "type": "movie",
-   "group": "Sci-Fi Romreiser",
-   "year": "2015",
-   "rating": 7.7,
-   "description": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But W...",
-   "poster": "https://image.tmdb.org/t/p/w500/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg"
-  },
-  {
-   "id": "tmdb:62",
-   "title": "2001: A Space Odyssey",
-   "type": "movie",
-   "group": "Sci-Fi Romreiser",
-   "year": "1968",
-   "rating": 8.0,
-   "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000,...",
-   "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/w5IDXtifKntw0ajv2co7jFlTQDM.jpg"
-  },
-  {
-   "id": "tmdb:686",
-   "title": "Contact",
-   "type": "movie",
-   "group": "Sci-Fi Romreiser",
-   "year": "1997",
-   "rating": 7.5,
-   "description": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to de...",
-   "poster": "https://image.tmdb.org/t/p/w500/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/aOzTr5FxlS06ppd5a5KaqKwOPgx.jpg"
-  },
-  {
-   "id": "tmdb:17431",
-   "title": "Moon",
-   "type": "movie",
-   "group": "Sci-Fi Romreiser",
-   "year": "2009",
-   "rating": 7.6,
-   "description": "With only three weeks left in his three-year contract, Sam Bell is eager to return to Earth. Stationed alone at a Moon-based fa...",
-   "poster": "https://image.tmdb.org/t/p/w500/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg"
-  }
- ]
+  "description": "Explore the cosmos: Real-life Apollo missions, Space Shuttle history, deep space exploration, and sci-fi space epics.",
+  "items": [
+    {
+      "id": "tmdb:549559",
+      "title": "Apollo 11",
+      "type": "movie",
+      "group": "Spaceflight History & Apollo",
+      "year": "2019",
+      "rating": 7.9,
+      "description": "A look at the Apollo 11 mission to land on the moon led by commander Neil Armstrong and pilot Buzz Aldrin.",
+      "poster": "https://image.tmdb.org/t/p/w500/woLMRroHyoTGoXyxdEeBJEYBFtu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/el4j0LHk56uH6ErE5FZu2x5UJx8.jpg",
+      "hero": true
+    },
+    {
+      "id": "tmdb:87917",
+      "title": "For All Mankind",
+      "type": "tv",
+      "group": "Spaceflight History & Apollo",
+      "year": "2019",
+      "rating": 7.8,
+      "description": "Explore an aspirational world where NASA and the space program remained a priority and a focal point of our hopes and dreams as...",
+      "poster": "https://image.tmdb.org/t/p/w500/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/9OQ5BIITkJwRJo9JA6AlCfJIGBQ.jpg"
+    },
+    {
+      "id": "tmdb:369972",
+      "title": "First Man",
+      "type": "movie",
+      "group": "Spaceflight History & Apollo",
+      "year": "2018",
+      "rating": 7.0,
+      "description": "A look at the life of the astronaut, Neil Armstrong, and the legendary space mission that led him to become the first man to wa...",
+      "poster": "https://image.tmdb.org/t/p/w500/i91mfvFcPPlaegcbOyjGgiWfZzh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/jrudoaXcoLyHRPdolyOGemXgPEs.jpg"
+    },
+    {
+      "id": "tmdb:568",
+      "title": "Apollo 13",
+      "type": "movie",
+      "group": "Spaceflight History & Apollo",
+      "year": "1995",
+      "rating": 7.5,
+      "description": "The true story of technical troubles that scuttle the Apollo 13 lunar mission in 1970, risking the lives of astronaut Jim Lovel...",
+      "poster": "https://image.tmdb.org/t/p/w500/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg"
+    },
+    {
+      "id": "tmdb:9549",
+      "title": "The Right Stuff",
+      "type": "movie",
+      "group": "Spaceflight History & Apollo",
+      "year": "1983",
+      "rating": 7.4,
+      "description": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the r...",
+      "poster": "https://image.tmdb.org/t/p/w500/htEr0vyHbU7FMr8qvTguTmaTvES.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/jPdRlbRBHGl2POLLk6Oylbav7ac.jpg"
+    },
+    {
+      "id": "tmdb:58474",
+      "title": "Cosmos",
+      "type": "tv",
+      "group": "Deep Space & Cosmos",
+      "year": "2014",
+      "rating": 8.5,
+      "description": "Famed astrophysicist Neil deGrasse Tyson provides clarity for the vision of the cosmos as he voyages across the universe with n...",
+      "poster": "https://image.tmdb.org/t/p/w500/5o07ps0QZ0bNoRYxTn9cPdRWlUu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/2Nwbv0hrN8sThLvgooShcPqmFrO.jpg",
+      "hero": true
+    },
+    {
+      "id": "tmdb:950445",
+      "title": "Return to Space",
+      "type": "movie",
+      "group": "Deep Space & Cosmos",
+      "year": "2022",
+      "rating": 6.6,
+      "description": "The inspirational rise of SpaceX as well as Elon Musk's two-decade effort to resurrect America’s space travel ambitions.",
+      "poster": "https://image.tmdb.org/t/p/w500/yUN0g7gJwr2JhqNZBYJS2obkxU2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/iCyvdh5LSjLBp9shd1dFmLLMqhs.jpg"
+    },
+    {
+      "id": "tmdb:108298",
+      "title": "Challenger: The Final Flight",
+      "type": "tv",
+      "group": "Deep Space & Cosmos",
+      "year": "2020",
+      "rating": 7.2,
+      "description": "Engineers, officials and the crew members' families provide their perspective on the 1986 Space Shuttle Challenger disaster and...",
+      "poster": "https://image.tmdb.org/t/p/w500/nJqCgP3vzu79mtf3i51Dv2B20Oy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/xq7Ptqf7GX9BAXamONFzOPOR6Op.jpg"
+    },
+    {
+      "id": "tmdb:68427",
+      "title": "Mars",
+      "type": "tv",
+      "group": "Deep Space & Cosmos",
+      "year": "2016",
+      "rating": 7.1,
+      "description": "The maiden crew of the Daedalus spacecraft must push itself to the brink of human capability in order to successfully establish...",
+      "poster": "https://image.tmdb.org/t/p/w500/xlT7aBrVqrRVnlaHQLCW12q3NK9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/mFeMpWfNj5PdUI2DGhaWDIWRIkU.jpg"
+    },
+    {
+      "id": "tmdb:157336",
+      "title": "Interstellar",
+      "type": "movie",
+      "group": "Sci-Fi Space Travel",
+      "year": "2014",
+      "rating": 8.5,
+      "description": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space tr...",
+      "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "hero": true
+    },
+    {
+      "id": "tmdb:49047",
+      "title": "Gravity",
+      "type": "movie",
+      "group": "Sci-Fi Space Travel",
+      "year": "2013",
+      "rating": 7.2,
+      "description": "Dr Ryan Stone, an engineer on her first space mission, and Matt Kowalski, an astronaut on his final expedition, have to survive...",
+      "poster": "https://image.tmdb.org/t/p/w500/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg"
+    },
+    {
+      "id": "tmdb:286217",
+      "title": "The Martian",
+      "type": "movie",
+      "group": "Sci-Fi Space Travel",
+      "year": "2015",
+      "rating": 7.7,
+      "description": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But W...",
+      "poster": "https://image.tmdb.org/t/p/w500/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg"
+    },
+    {
+      "id": "tmdb:62",
+      "title": "2001: A Space Odyssey",
+      "type": "movie",
+      "group": "Sci-Fi Space Travel",
+      "year": "1968",
+      "rating": 8.0,
+      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000,...",
+      "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/w5IDXtifKntw0ajv2co7jFlTQDM.jpg"
+    },
+    {
+      "id": "tmdb:686",
+      "title": "Contact",
+      "type": "movie",
+      "group": "Sci-Fi Space Travel",
+      "year": "1997",
+      "rating": 7.5,
+      "description": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to de...",
+      "poster": "https://image.tmdb.org/t/p/w500/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/aOzTr5FxlS06ppd5a5KaqKwOPgx.jpg"
+    },
+    {
+      "id": "tmdb:17431",
+      "title": "Moon",
+      "type": "movie",
+      "group": "Sci-Fi Space Travel",
+      "year": "2009",
+      "rating": 7.6,
+      "description": "With only three weeks left in his three-year contract, Sam Bell is eager to return to Earth. Stationed alone at a Moon-based fa...",
+      "poster": "https://image.tmdb.org/t/p/w500/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "notice": "Konfigurer dine Nordisk Krim & Drama innstillinger.",
+  "notice": "Configure your Nordisk Krim & Drama settings.",
   "sections": [
     {
       "id": "display",
-      "title": "Visningsinnstillinger",
-      "description": "Konfigurer visning og antall titler per kategori.",
+      "title": "Display Settings",
+      "description": "Configure display options and title limits per shelf.",
       "fields": [
         {
           "id": "enabled",
           "type": "toggle",
-          "label": "Aktiver Nordisk Hub",
-          "description": "Vis Nordisk Hub i hovedmenyen",
+          "label": "Enable Nordisk Krim & Drama",
+          "description": "Show Nordisk Krim & Drama in the main navigation",
           "value": true
         },
         {
           "id": "limit_per_row",
           "type": "select",
-          "label": "Antall titler per linje",
-          "description": "Velg hvor mange titler som skal vises per kategori",
+          "label": "Titles per row",
+          "description": "Select how many titles to display per category shelf",
           "value": "25",
           "options": [
             {
               "value": "25",
-              "label": "25 titler (standard)"
+              "label": "25 titles (default)"
             },
             {
               "value": "50",
-              "label": "50 titler"
+              "label": "50 titles"
             },
             {
               "value": "100",
-              "label": "Alle titler"
+              "label": "All titles"
             }
           ]
         }
@@ -39,35 +39,35 @@
     },
     {
       "id": "categories",
-      "title": "Kategorier",
-      "description": "Velg hvilke samlinger du vil vise på siden.",
+      "title": "Categories",
+      "description": "Select which category shelves to display on the page.",
       "fields": [
         {
           "id": "nordic_noir",
           "type": "toggle",
-          "label": "Nordic Noir & Krim",
-          "description": "Broen, Forbrytelsen, Menn som hater kvinner, Kastanjemannen m.fl.",
+          "label": "Nordic Noir & Gripping Thrillers",
+          "description": "The Bridge, The Killing, The Girl with the Dragon Tattoo, The Chestnut Man and more.",
           "value": true
         },
         {
           "id": "norwegian_drama",
           "type": "toggle",
-          "label": "Norsk Drama & Spenning",
-          "description": "Exit, Makta, Krigsseileren, Lykkeland, Rådebank, Heimebane m.fl.",
+          "label": "Acclaimed Nordic Drama",
+          "description": "Exit, Power Play, War Sailor, State of Happiness, Young and Promising, Nobel and more.",
           "value": true
         },
         {
           "id": "norwegian_classics",
           "type": "toggle",
-          "label": "Norske Filmklassikere",
-          "description": "Flåklypa Grand Prix, Trolljegeren, Bølgen, Max Manus, Kon-Tiki m.fl.",
+          "label": "Epic Historical & War Hits",
+          "description": "The Pinchcliffe Grand Prix, Trollhunter, The Wave, Max Manus, Kon-Tiki and more.",
           "value": true
         },
         {
           "id": "norwegian_comedy",
           "type": "toggle",
-          "label": "Norsk Humor & Underholdning",
-          "description": "Dag, Side om side, Førstegangstjenesten, Hvite gutter, Neste sommer m.fl.",
+          "label": "Nordic Comedy Classics",
+          "description": "Dag, Side om side, Førstegangstjenesten, Hvite gutter, Neste sommer and more.",
           "value": true
         }
       ]

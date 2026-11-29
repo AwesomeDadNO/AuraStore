@@ -1,8 +1,8 @@
 {
   "id": "org.community.nordichub",
-  "name": "Nordisk Krim & Drama",
+  "name": "Nordic Crime & Drama",
   "version": "1.0.0",
-  "description": "Det ypperste av norsk og skandinavisk underholdning: Nordic Noir, norske dramasuksesser, storfilmer og humorklassikere.",
+  "description": "The finest Nordic and Scandinavian entertainment: Nordic Noir, acclaimed dramas, historic blockbusters, and beloved comedy classics.",
   "publisher": "Aura Community",
   "resources": [
     "catalog",
@@ -32,7 +32,7 @@
     "page": {
       "enabled": true,
       "route": "nordichub",
-      "title": "Nordisk Hub",
+      "title": "Nordic Crime & Drama",
       "icon": "tv",
       "layout": "catalog_rows",
       "path": "/AuraStore/plugins/NordicHub/catalogs.json",
