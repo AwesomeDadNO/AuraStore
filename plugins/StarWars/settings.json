@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Star Wars-visningsinnstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per tidslinje.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Star Wars",
+          "description": "Vis Star Wars i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per tidslinje",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eras",
+      "title": "Tidslinjer og epoker",
+      "description": "Velg hvilke epoker du vil vise i katalogen din.",
+      "fields": [
+        {
+          "id": "prequels",
+          "type": "toggle",
+          "label": "The Prequel Era (Fall of the Jedi)",
+          "description": "The Acolyte, Episode I–III, The Clone Wars og Tales of the Jedi",
+          "value": true
+        },
+        {
+          "id": "empire",
+          "type": "toggle",
+          "label": "Reign of the Empire (Early Rebellion)",
+          "description": "The Bad Batch, Solo, Obi-Wan Kenobi, Rebels, Andor og Rogue One",
+          "value": true
+        },
+        {
+          "id": "originals",
+          "type": "toggle",
+          "label": "The Original Trilogy (Galactic Civil War)",
+          "description": "Episode IV: A New Hope, Episode V: The Empire Strikes Back og Episode VI: Return of the Jedi",
+          "value": true
+        },
+        {
+          "id": "mandoverse",
+          "type": "toggle",
+          "label": "The New Republic & The Mandoverse",
+          "description": "The Mandalorian, The Book of Boba Fett, Ahsoka og Skeleton Crew",
+          "value": true
+        },
+        {
+          "id": "sequels",
+          "type": "toggle",
+          "label": "The Sequel Trilogy & Resistance",
+          "description": "Star Wars Resistance, Episode VII–IX",
+          "value": true
+        },
+        {
+          "id": "animations",
+          "type": "toggle",
+          "label": "Animation & Legends",
+          "description": "Visions, Clone Wars (2003), LEGO Star Wars, Droids og Ewoks",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

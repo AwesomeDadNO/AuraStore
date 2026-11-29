@@ -3,13 +3,13 @@
   "lastUpdated": "2026-11-29",
   "catalog": [
     {
-      "id": "org.community.streaming-catalogs",
-      "name": "Streaming Catalogs",
+      "id": "org.community.starwars",
+      "name": "Star Wars",
       "version": "1.0.0",
       "publisher": "Aura Community",
       "badge": "Community",
-      "description": "Trending filmer og serier på Netflix, HBO Max, Disney+, Apple TV+ og Prime Video.",
-      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StreamingCatalogs/manifest.json"
+      "description": "Watch the entire Star Wars catalog in chronological order! The Skywalker Saga, The Mandoverse, Andor, The Clone Wars, Animations, and Specials!",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StarWars/manifest.json"
     },
     {
       "id": "org.community.marvel",
@@ -19,6 +19,15 @@
       "badge": "Community",
       "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
       "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/Marvel/manifest.json"
+    },
+    {
+      "id": "org.community.streaming-catalogs",
+      "name": "Streaming Catalogs",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Community",
+      "description": "Trending filmer og serier på Netflix, HBO Max, Disney+, Apple TV+ og Prime Video.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StreamingCatalogs/manifest.json"
     },
     {
       "id": "org.community.subtitles.nordic",

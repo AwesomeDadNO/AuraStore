@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "catalog": [
     {
+      "id": "org.community.starwars",
+      "name": "Star Wars",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Watch the entire Star Wars catalog in chronological order! The Skywalker Saga, The Mandoverse, Andor, The Clone Wars, Animations, and Specials!",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StarWars/manifest.json"
+    },
+    {
       "id": "org.community.marvel",
       "name": "Marvel",
       "version": "1.0.0",
@@ -52,6 +61,14 @@
       "kind": "builtin-module",
       "id": "aura.home",
       "requires": ["auracore"]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.starwars",
+      "name": "Star Wars",
+      "version": "1.0.0",
+      "description": "Watch the entire Star Wars catalog in chronological order! The Skywalker Saga, The Mandoverse, Andor, The Clone Wars, Animations, and Specials!",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StarWars/manifest.json"
     },
     {
       "kind": "json-plugin",

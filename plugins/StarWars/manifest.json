@@ -1,0 +1,45 @@
+{
+  "id": "org.community.starwars",
+  "name": "Star Wars",
+  "version": "1.0.0",
+  "description": "Watch the entire Star Wars catalog in chronological order! The Skywalker Saga, The Mandoverse, Andor, The Clone Wars, Animations, and Specials!",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "starwars_movies",
+      "name": "Star Wars Movies"
+    },
+    {
+      "type": "series",
+      "id": "starwars_series",
+      "name": "Star Wars Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "starwars",
+      "title": "Star Wars",
+      "icon": "movie",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/StarWars/catalogs.json",
+      "order": 37
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/StarWars/settings.json"
+    }
+  }
+}
