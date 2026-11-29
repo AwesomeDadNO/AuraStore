@@ -46,21 +46,21 @@
           "id": "nature",
           "type": "toggle",
           "label": "Natur & Planet i verdensklasse",
-          "description": "Planet Earth I-III, Our Planet, Blue Planet II m.fl.",
+          "description": "Planet Earth, Blue Planet, Frozen Planet, Our Planet m.fl.",
           "value": true
         },
         {
           "id": "crime",
           "type": "toggle",
           "label": "Ekte Krim (True Crime)",
-          "description": "Making a Murderer, The Jinx, Tiger King, Don't F**k with Cats m.fl.",
+          "description": "Making a Murderer, The Jinx, Tiger King, Ted Bundy, Night Stalker m.fl.",
           "value": true
         },
         {
           "id": "history",
           "type": "toggle",
           "label": "Historie & Krig i farger",
-          "description": "World War II in Colour, The Vietnam War, Apocalypse m.fl.",
+          "description": "WWII in Colour, The Vietnam War, Apocalypse, Turning Point m.fl.",
           "value": true
         },
         {
@@ -68,6 +68,13 @@
           "type": "toggle",
           "label": "Svindlere, Kulter & Skandaler",
           "description": "The Tinder Swindler, FYRE, The Social Dilemma, Wild Wild Country m.fl.",
+          "value": true
+        },
+        {
+          "id": "sports",
+          "type": "toggle",
+          "label": "Sport & Menneskelige Triumfer",
+          "description": "The Last Dance, F1: Drive to Survive, Free Solo, 14 Peaks, Senna m.fl.",
           "value": true
         }
       ]
