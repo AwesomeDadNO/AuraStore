@@ -1,12 +1,39 @@
 {
   "schemaVersion": 1,
+  "catalog": [
+    {
+      "id": "no.aura.streams",
+      "name": "AuraStreams",
+      "version": "1.0.0",
+      "publisher": "AuraSystems",
+      "badge": "Offisiell",
+      "description": "Modulær flerkildeløser for film og serier med Debrid-akselerasjon, 7s timeout og TV-fargetilpasning.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AuraStreams-v1/manifest.json"
+    },
+    {
+      "id": "no.aura.iptv",
+      "name": "AuraLive / IPTV",
+      "version": "1.0.0",
+      "publisher": "AuraSystems",
+      "badge": "Offisiell",
+      "description": "BYO-spilleliste for direktesendt TV (M3U/M3U8, Xtream Codes, HDHomeRun) med EPG-programguide, kanallogoer og kategorier.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AuraIPTV/manifest.json"
+    },
+    {
+      "id": "no.aura.store.open-films",
+      "name": "Open Films",
+      "version": "1.0.0",
+      "publisher": "AuraSystems",
+      "badge": "Offisiell",
+      "description": "Demonstrasjonskilder for åpne filmer (Big Buck Bunny, m.m.).",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/OpenFilms/manifest.json"
+    }
+  ],
   "entries": [
     {
       "kind": "builtin-module",
       "id": "aura.home",
-      "requires": [
-        "auracore"
-      ]
+      "requires": ["auracore"]
     },
     {
       "kind": "json-plugin",
@@ -14,7 +41,15 @@
       "name": "AuraStreams",
       "version": "1.0.0",
       "description": "Modulær flerkildeløser for film og serier med Debrid-akselerasjon, 7s timeout og TV-fargetilpasning.",
-      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AuraStreams/manifest.json"
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AuraStreams-v1/manifest.json"
+    },
+    {
+      "kind": "json-plugin",
+      "id": "no.aura.iptv",
+      "name": "AuraLive / IPTV",
+      "version": "1.0.0",
+      "description": "BYO-spilleliste for direktesendt TV (M3U/M3U8, Xtream Codes, HDHomeRun) med EPG-programguide, kanallogoer og kategorier.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AuraIPTV/manifest.json"
     },
     {
       "kind": "json-plugin",

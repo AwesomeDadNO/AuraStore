@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "no.aura.iptv",
+  "version": "1.0.0",
+  "name": "AuraLive / IPTV",
+  "publisher": "AuraSystems",
+  "description": "BYO-spilleliste for direktesendt TV (M3U/M3U8, Xtream Codes, HDHomeRun) med EPG-programguide, kanallogoer og kategorier.",
+  "capabilities": {
+    "streams": {
+      "path": "/v1/streams",
+      "mediaTypes": ["tv"],
+      "idNamespaces": ["tv"],
+      "mediaOrigins": []
+    },
+    "settings": {
+      "path": "/aura/settings"
+    }
+  }
+}
