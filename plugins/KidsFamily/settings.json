@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Kids & Family innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Kids & Family",
+          "description": "Vis Kids & Family i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "title": "Kategorier",
+      "description": "Velg hvilke barne- og familiekategorier du vil vise på siden.",
+      "fields": [
+        {
+          "id": "pixar",
+          "type": "toggle",
+          "label": "Pixar Magien",
+          "description": "Innsiden ut 1-2, Toy Story, Coco, Se opp, Oppdrag Nemo, WALL·E m.fl.",
+          "value": true
+        },
+        {
+          "id": "lindgren",
+          "type": "toggle",
+          "label": "Astrid Lindgren Klassikere",
+          "description": "Pippi Langstrømpe, Emil i Lønneberga, Ronja Røverdatter, Brødrene Løvehjerte",
+          "value": true
+        },
+        {
+          "id": "dreamworks",
+          "type": "toggle",
+          "label": "DreamWorks & Illumination",
+          "description": "Shrek, Dragetreneren, Kung Fu Panda, Grusomme meg, Pus med støvler",
+          "value": true
+        },
+        {
+          "id": "disney",
+          "type": "toggle",
+          "label": "Disney Animasjonsklassikere",
+          "description": "Løvenes konge, Aladdin, Skjønnheten og Udyret, Frost, Vaiana, To på rømmen",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

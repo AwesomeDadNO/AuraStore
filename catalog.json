@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "catalog": [
     {
+      "id": "org.community.kidsfamily",
+      "name": "Kids & Family Zone",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Family classics and animated adventures: Pixar magic, Astrid Lindgren favourites, DreamWorks hits, and Disney animation.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/KidsFamily/manifest.json"
+    },
+    {
+      "id": "org.community.truecrimenature",
+      "name": "True Crime & Dokueliten",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Watch world-class documentaries: Nature epics by David Attenborough, gripping True Crime, landmark war history, and notorious scandals.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/TrueCrimeNature/manifest.json"
+    },
+    {
+      "id": "org.community.animemasterpieces",
+      "name": "Anime Masterpieces",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Watch the greatest anime masterpieces: Studio Ghibli, Makoto Shinkai films, Cyberpunk & Sci-Fi, and legendary Shonen series.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AnimeMasterpieces/manifest.json"
+    },
+    {
       "id": "org.community.videogames",
       "name": "Video Game Adaptations",
       "version": "1.0.0",
@@ -126,6 +153,30 @@
       "requires": [
         "auracore"
       ]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.kidsfamily",
+      "name": "Kids & Family Zone",
+      "version": "1.0.0",
+      "description": "Family classics and animated adventures: Pixar magic, Astrid Lindgren favourites, DreamWorks hits, and Disney animation.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/KidsFamily/manifest.json"
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.truecrimenature",
+      "name": "True Crime & Dokueliten",
+      "version": "1.0.0",
+      "description": "Watch world-class documentaries: Nature epics by David Attenborough, gripping True Crime, landmark war history, and notorious scandals.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/TrueCrimeNature/manifest.json"
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.animemasterpieces",
+      "name": "Anime Masterpieces",
+      "version": "1.0.0",
+      "description": "Watch the greatest anime masterpieces: Studio Ghibli, Makoto Shinkai films, Cyberpunk & Sci-Fi, and legendary Shonen series.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/AnimeMasterpieces/manifest.json"
     },
     {
       "kind": "json-plugin",

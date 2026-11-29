@@ -1,0 +1,45 @@
+{
+  "id": "org.community.kidsfamily",
+  "name": "Kids & Family Zone",
+  "version": "1.0.0",
+  "description": "Family classics and animated adventures: Pixar magic, Astrid Lindgren favourites, DreamWorks hits, and Disney animation.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "kids_movies",
+      "name": "Barn & Familiefilmer"
+    },
+    {
+      "type": "series",
+      "id": "kids_series",
+      "name": "Barn & Familieserier"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "kidsfamily",
+      "title": "Kids & Family",
+      "icon": "star",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/KidsFamily/catalogs.json",
+      "order": 47
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/KidsFamily/settings.json"
+    }
+  }
+}

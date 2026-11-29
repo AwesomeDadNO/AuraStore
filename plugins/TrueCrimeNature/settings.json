@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine True Crime & Dokueliten innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Dokumentar",
+          "description": "Vis Dokumentar i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "title": "Kategorier",
+      "description": "Velg hvilke dokumentarkategorier du vil vise på siden.",
+      "fields": [
+        {
+          "id": "nature",
+          "type": "toggle",
+          "label": "Natur & Planet i verdensklasse",
+          "description": "Planet Earth I-III, Our Planet, Blue Planet II m.fl.",
+          "value": true
+        },
+        {
+          "id": "crime",
+          "type": "toggle",
+          "label": "Ekte Krim (True Crime)",
+          "description": "Making a Murderer, The Jinx, Tiger King, Don't F**k with Cats m.fl.",
+          "value": true
+        },
+        {
+          "id": "history",
+          "type": "toggle",
+          "label": "Historie & Krig i farger",
+          "description": "World War II in Colour, The Vietnam War, Apocalypse m.fl.",
+          "value": true
+        },
+        {
+          "id": "scandals",
+          "type": "toggle",
+          "label": "Svindlere, Kulter & Skandaler",
+          "description": "The Tinder Swindler, FYRE, The Social Dilemma, Wild Wild Country m.fl.",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

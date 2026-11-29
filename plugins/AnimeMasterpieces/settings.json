@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Anime Masterpieces innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Anime Masterpieces",
+          "description": "Vis Anime i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "title": "Kategorier",
+      "description": "Velg hvilke anime-kategorier du vil vise på siden.",
+      "fields": [
+        {
+          "id": "ghibli",
+          "type": "toggle",
+          "label": "Studio Ghibli & Miyazaki",
+          "description": "Chihiro og heksene, Min nabo Totoro, Prinsesse Mononoke, Levende slott m.fl.",
+          "value": true
+        },
+        {
+          "id": "modern",
+          "type": "toggle",
+          "label": "Moderne Anime-klassikere",
+          "description": "Your Name, Suzume, Weathering with You, A Silent Voice m.fl.",
+          "value": true
+        },
+        {
+          "id": "cyberpunk",
+          "type": "toggle",
+          "label": "Cyberpunk & Sci-Fi",
+          "description": "Akira, Ghost in the Shell, Cowboy Bebop, Evangelion, Steins;Gate",
+          "value": true
+        },
+        {
+          "id": "shonen",
+          "type": "toggle",
+          "label": "Shonen Legends & Epics",
+          "description": "Attack on Titan, Demon Slayer, Jujutsu Kaisen, Death Note, Fullmetal Alchemist m.fl.",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+ "description": "Watch world-class documentaries: Nature epics by David Attenborough, gripping True Crime, landmark war history, and notorious scandals.",
+ "items": [
+  {
+   "id": "tmdb:1044",
+   "title": "Planet Earth",
+   "type": "tv",
+   "group": "Natur & Planet i verdensklasse",
+   "year": "2006",
+   "rating": 8.6,
+   "description": "David Attenborough celebrates the amazing variety of the natural world in this epic documentary series, filmed over four years ...",
+   "poster": "https://image.tmdb.org/t/p/w500/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/rsQDFOcMvmX93MNot0bwLaRi9hK.jpg",
+   "hero": true
+  },
+  {
+   "id": "tmdb:68595",
+   "title": "Planet Earth II",
+   "type": "tv",
+   "group": "Natur & Planet i verdensklasse",
+   "year": "2016",
+   "rating": 8.6,
+   "description": "David Attenborough presents a documentary series exploring how animals meet the challenges of surviving in the most iconic habi...",
+   "poster": "https://image.tmdb.org/t/p/w500/5maYKYzWpE68ycxGh1luu4P2LOS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1DYpBOVdb7Mzc9DgMCdIBTN1JEC.jpg"
+  },
+  {
+   "id": "tmdb:116156",
+   "title": "Planet Earth III",
+   "type": "tv",
+   "group": "Natur & Planet i verdensklasse",
+   "year": "2023",
+   "rating": 8.6,
+   "description": "Journeying to the far reaches of our planet, this eight part series follows some of the world's most amazing species, telling e...",
+   "poster": "https://image.tmdb.org/t/p/w500/5jr6ulNc6u613cmT7di7MtfusjC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/3TOUvY2NZx8r31UHA3CQdRAY271.jpg"
+  },
+  {
+   "id": "tmdb:83880",
+   "title": "Our Planet",
+   "type": "tv",
+   "group": "Natur & Planet i verdensklasse",
+   "year": "2019",
+   "rating": 8.5,
+   "description": "Experience our planet's natural beauty and examine how climate change impacts all living creatures in this ambitious documentar...",
+   "poster": "https://image.tmdb.org/t/p/w500/wRSnArnQBmeUYb5GWDU595bGsBr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/p8EUX6MPSNLxVwqO3fCYTi896Ro.jpg"
+  },
+  {
+   "id": "tmdb:74313",
+   "title": "Blue Planet II",
+   "type": "tv",
+   "group": "Natur & Planet i verdensklasse",
+   "year": "2017",
+   "rating": 8.6,
+   "description": "There is nowhere more powerful and unforgiving yet more beautiful and compelling than the ocean. Join us and explore the greate...",
+   "poster": "https://image.tmdb.org/t/p/w500/j1NsoYYDYHnPkRr7Enqr8tlexgO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1nfIEJu02Zhv9omTKkzwHnK8Dji.jpg"
+  },
+  {
+   "id": "tmdb:64439",
+   "title": "Making a Murderer",
+   "type": "tv",
+   "group": "Ekte Krim (True Crime)",
+   "year": "2015",
+   "rating": 7.8,
+   "description": "Filmed over 10 years, this real-life thriller follows a DNA exoneree who, while exposing police corruption, becomes a suspect i...",
+   "poster": "https://image.tmdb.org/t/p/w500/sy2nV3rCcJQaRK5M0NWvvTU7CBx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/i0bVPXHdvLQzE1Ld8dDwbCj1kOW.jpg",
+   "hero": true
+  },
+  {
+   "id": "tmdb:61929",
+   "title": "The Jinx",
+   "type": "tv",
+   "group": "Ekte Krim (True Crime)",
+   "year": "2015",
+   "rating": 8.0,
+   "description": "Robert Durst, scion of NY's billionaire real-estate family, has been accused of three murders but has evaded justice for over 3...",
+   "poster": "https://image.tmdb.org/t/p/w500/qY3rk9hH6dzgDrIkonxxHBF3rp8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/rDJei8aoHbhgKOSgFSZ4zI6sbwa.jpg"
+  },
+  {
+   "id": "tmdb:100698",
+   "title": "Tiger King",
+   "type": "tv",
+   "group": "Ekte Krim (True Crime)",
+   "year": "2020",
+   "rating": 6.9,
+   "description": "A zoo owner spirals out of control amid a cast of eccentric characters in this true murder-for-hire story from the underworld o...",
+   "poster": "https://image.tmdb.org/t/p/w500/dXQCEjVth8P8L47XIsoRt0oL8Gw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/8GGD7djS6oqTWcKwJb3uT833xeA.jpg"
+  },
+  {
+   "id": "tmdb:96129",
+   "title": "Don't F**k with Cats: Hunting an Internet Killer",
+   "type": "tv",
+   "group": "Ekte Krim (True Crime)",
+   "year": "2019",
+   "rating": 7.6,
+   "description": "A twisted criminal's gruesome videos drive a group of amateur online sleuths to launch a risky manhunt that pulls them into a d...",
+   "poster": "https://image.tmdb.org/t/p/w500/Crc4XkhLddMTNJfj1iLca0w1Bb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5B5hpcQ4hc6ywi1MiauLhs4liem.jpg"
+  },
+  {
+   "id": "tmdb:21421",
+   "title": "The Staircase",
+   "type": "tv",
+   "group": "Ekte Krim (True Crime)",
+   "year": "2004",
+   "rating": 7.6,
+   "description": "Academy Award-winning documentary filmmaker, Jean-Xavier de Lestrade, presents a gripping courtroom thriller, offering a rare a...",
+   "poster": "https://image.tmdb.org/t/p/w500/cZUtfXWbMrJZn5WsJzKmpBF9tMJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7C2WWl6OhH122jZapXdzXO5HM51.jpg"
+  },
+  {
+   "id": "tmdb:42154",
+   "title": "World War II in Colour",
+   "type": "tv",
+   "group": "Historie & Krig i farger",
+   "year": "2009",
+   "rating": 7.7,
+   "description": "Robert Powell narrates this miniseries recounting the events of World War II, covering the Western Front, Eastern Front, and th...",
+   "poster": "https://image.tmdb.org/t/p/w500/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/sSeUT9uDlxgiKxmeqT93eUT1uUx.jpg",
+   "hero": true
+  },
+  {
+   "id": "tmdb:46434",
+   "title": "The Vietnam War",
+   "type": "tv",
+   "group": "Historie & Krig i farger",
+   "year": "2017",
+   "rating": 8.3,
+   "description": "An immersive 360-degree narrative telling the epic story of the Vietnam War as it has never before been told on film. Featuring...",
+   "poster": "https://image.tmdb.org/t/p/w500/tKt4lYTA4YmfBUH5Vtd7qqgqGBW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xxxcjcIoK4OuVjchnnpUuSSE8Ks.jpg"
+  },
+  {
+   "id": "tmdb:33189",
+   "title": "Apocalypse: The Second World War",
+   "type": "tv",
+   "group": "Historie & Krig i farger",
+   "year": "2009",
+   "rating": 8.4,
+   "description": "A six-part French documentary about the Second World War composed exclusively of actual footage of the war as filmed by war cor...",
+   "poster": "https://image.tmdb.org/t/p/w500/vhcqMr8UEYNlt1yzWqLndYWEgeo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/qLpFwOWA59lRlXjY8TRGZ1kn8NR.jpg"
+  },
+  {
+   "id": "tmdb:923632",
+   "title": "The Tinder Swindler",
+   "type": "movie",
+   "group": "Svindlere, Kulter & Skandaler",
+   "year": "2022",
+   "rating": 7.0,
+   "description": "Posing as a wealthy, jet-setting diamond mogul, an Israeli conman wooed women online then conned them out of millions of dollar...",
+   "poster": "https://image.tmdb.org/t/p/w500/iLUSFjdavIf0SrP7ldoQ1xomQVC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/iiq2cWUYblgfvaVn0h3xZMZK65j.jpg",
+   "hero": true
+  },
+  {
+   "id": "tmdb:567860",
+   "title": "FYRE: The Greatest Party That Never Happened",
+   "type": "movie",
+   "group": "Svindlere, Kulter & Skandaler",
+   "year": "2018",
+   "rating": 6.9,
+   "description": "He promised supermodels and yachts, but delivered tents and cheese sandwiches. How one man engineered a music festival disaster.",
+   "poster": "https://image.tmdb.org/t/p/w500/yFsP0BAJhAH3RTXCAnGvI1CtaUb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5i2prsAzznXWGSmhkr9yMh5tnmO.jpg"
+  },
+  {
+   "id": "tmdb:656690",
+   "title": "The Social Dilemma",
+   "type": "movie",
+   "group": "Svindlere, Kulter & Skandaler",
+   "year": "2020",
+   "rating": 7.5,
+   "description": "This documentary-drama hybrid explores the dangerous human impact of social networking, with tech experts sounding the alarm on...",
+   "poster": "https://image.tmdb.org/t/p/w500/jcaM6V2tCtu6iMHDsGLBUbaYgYp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/iYqoT9VBGdGTuLl3cjfbG7ZXDkP.jpg"
+  },
+  {
+   "id": "tmdb:77601",
+   "title": "Wild Wild Country",
+   "type": "tv",
+   "group": "Svindlere, Kulter & Skandaler",
+   "year": "2018",
+   "rating": 7.7,
+   "description": "When a controversial cult leader builds a utopian city in the Oregon desert, conflict with the locals escalates into a national...",
+   "poster": "https://image.tmdb.org/t/p/w500/kprB5Jj2LYQAYlqVQMEucT2vGt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/sDuM3zw8OBqfciFVwR2r2loGDte.jpg"
+  },
+  {
+   "id": "tmdb:157709",
+   "title": "Bad Vegan: Fame. Fraud. Fugitives.",
+   "type": "tv",
+   "group": "Svindlere, Kulter & Skandaler",
+   "year": "2022",
+   "rating": 6.2,
+   "description": "After marrying a mysterious man who claimed he could make her dog immortal, a celebrated vegan restaurateur finds her life veer...",
+   "poster": "https://image.tmdb.org/t/p/w500/kcZ0dcgRo5miznCTJtqoB2b6p4j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/cMYMmTcgmSsx0Cq3g7YJ8jetlEi.jpg"
+  }
+ ]
+}

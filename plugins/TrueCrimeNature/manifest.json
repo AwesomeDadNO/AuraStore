@@ -1,0 +1,45 @@
+{
+  "id": "org.community.truecrimenature",
+  "name": "True Crime & Dokueliten",
+  "version": "1.0.0",
+  "description": "Watch world-class documentaries: Nature epics by David Attenborough, gripping True Crime, landmark war history, and notorious scandals.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "docu_movies",
+      "name": "Dokumentarfilmer"
+    },
+    {
+      "type": "series",
+      "id": "docu_series",
+      "name": "Dokumentarserier"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "truecrimenature",
+      "title": "Dokumentar",
+      "icon": "tv",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/TrueCrimeNature/catalogs.json",
+      "order": 46
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/TrueCrimeNature/settings.json"
+    }
+  }
+}

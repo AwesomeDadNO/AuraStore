@@ -1,0 +1,45 @@
+{
+  "id": "org.community.animemasterpieces",
+  "name": "Anime Masterpieces",
+  "version": "1.0.0",
+  "description": "Watch the greatest anime masterpieces: Studio Ghibli, Makoto Shinkai films, Cyberpunk & Sci-Fi, and legendary Shonen series.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "anime_movies",
+      "name": "Anime Movies"
+    },
+    {
+      "type": "series",
+      "id": "anime_series",
+      "name": "Anime Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "animemasterpieces",
+      "title": "Anime",
+      "icon": "star",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/AnimeMasterpieces/catalogs.json",
+      "order": 45
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/AnimeMasterpieces/settings.json"
+    }
+  }
+}
