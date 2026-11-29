@@ -1,0 +1,71 @@
+{
+  "id": "aurastreams",
+  "name": "AuraStreams",
+  "version": "1.0.0",
+  "description": "Modulær flerkildeløser for film og serier med Debrid-akselerasjon, parallell innhenting (7s timeout) og fargetilpasning for TV.",
+  "author": "AuraSystems",
+  "entryPoint": "no.aura.plugins.aurastreams.AuraStreamsRepository",
+  "settingsEntryPoint": "no.aura.plugins.aurastreams.AuraStreamsSettingsScreen",
+  "capabilities": [
+    "stream_resolution",
+    "debrid_caching",
+    "hdr_detection",
+    "tv_color_optimization"
+  ],
+  "endpoints": {
+    "streamEndpoint": "aurastreams://streams",
+    "manifestEndpoint": "aurastreams://manifest",
+    "healthEndpoint": "aurastreams://health",
+    "debridValidationEndpoint": "aurastreams://validate-debrid"
+  },
+  "configSchema": [
+    {
+      "id": "debrid_api_key",
+      "label": "Debrid API-nøkkel",
+      "type": "API_KEY",
+      "description": "Personlig API-nøkkel for debrid-tjeneste for umiddelbar hurtigbufring og direkte HTTPS-streaming.",
+      "required": false,
+      "category": "Autentisering"
+    },
+    {
+      "id": "provider_urls",
+      "label": "Strømmeleverandører (URL-er)",
+      "type": "TEXT",
+      "description": "Kommaseparert liste med HTTPS-endepunkter for kildesøkere.",
+      "required": false,
+      "category": "Kilder"
+    },
+    {
+      "id": "cached_first",
+      "label": "Prioriter bufret innhold",
+      "type": "TOGGLE",
+      "description": "Vis kilder som er ferdig lastet i debrid-skyen øverst på listen.",
+      "defaultValue": "true",
+      "required": false,
+      "category": "Sortering"
+    },
+    {
+      "id": "prefer_hdr10_on_samsung",
+      "label": "Samsung TV fargetilpasning",
+      "type": "TOGGLE",
+      "description": "Prioriter HDR10 fremfor ren Dolby Vision (profil 5) for å forhindre grått slør / grå letterbox.",
+      "defaultValue": "true",
+      "required": false,
+      "category": "Skjerm og bilde"
+    },
+    {
+      "id": "preferred_resolution",
+      "label": "Foretrukket oppløsning",
+      "type": "SINGLE_SELECT",
+      "description": "Velg målrettet standardkvalitet ved automatisk avspilling.",
+      "defaultValue": "2160p",
+      "options": [
+        { "key": "2160p", "label": "4K UHD (2160p)" },
+        { "key": "1080p", "label": "1080p Full HD" },
+        { "key": "720p", "label": "720p HD" }
+      ],
+      "required": false,
+      "category": "Kvalitet"
+    }
+  ]
+}
