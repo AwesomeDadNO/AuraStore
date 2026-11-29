@@ -3,6 +3,15 @@
   "lastUpdated": "2026-11-29",
   "catalog": [
     {
+      "id": "org.community.nordichub",
+      "name": "Nordisk Krim & Drama",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Community",
+      "description": "Det ypperste av norsk og skandinavisk underholdning: Nordic Noir, norske dramasuksesser, storfilmer og humorklassikere.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/NordicHub/manifest.json"
+    },
+    {
       "id": "org.community.directorsshowcase",
       "name": "Master Directors",
       "version": "1.0.0",

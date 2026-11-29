@@ -1,0 +1,45 @@
+{
+  "id": "org.community.nordichub",
+  "name": "Nordisk Krim & Drama",
+  "version": "1.0.0",
+  "description": "Det ypperste av norsk og skandinavisk underholdning: Nordic Noir, norske dramasuksesser, storfilmer og humorklassikere.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "nordic_movies",
+      "name": "Nordiske Filmer"
+    },
+    {
+      "type": "series",
+      "id": "nordic_series",
+      "name": "Nordiske Serier"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "nordichub",
+      "title": "Nordisk Hub",
+      "icon": "flag",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/NordicHub/catalogs.json",
+      "order": 43
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/NordicHub/settings.json"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Nordisk Krim & Drama innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Nordisk Hub",
+          "description": "Vis Nordisk Hub i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categories",
+      "title": "Kategorier",
+      "description": "Velg hvilke samlinger du vil vise på siden.",
+      "fields": [
+        {
+          "id": "nordic_noir",
+          "type": "toggle",
+          "label": "Nordic Noir & Krim",
+          "description": "Broen, Forbrytelsen, Menn som hater kvinner, Kastanjemannen m.fl.",
+          "value": true
+        },
+        {
+          "id": "norwegian_drama",
+          "type": "toggle",
+          "label": "Norsk Drama & Spenning",
+          "description": "Exit, Makta, Krigsseileren, Lykkeland, Rådebank, Heimebane m.fl.",
+          "value": true
+        },
+        {
+          "id": "norwegian_classics",
+          "type": "toggle",
+          "label": "Norske Filmklassikere",
+          "description": "Flåklypa Grand Prix, Trolljegeren, Bølgen, Max Manus, Kon-Tiki m.fl.",
+          "value": true
+        },
+        {
+          "id": "norwegian_comedy",
+          "type": "toggle",
+          "label": "Norsk Humor & Underholdning",
+          "description": "Dag, Side om side, Førstegangstjenesten, Hvite gutter, Neste sommer m.fl.",
+          "value": true
+        }
+      ]
+    }
+  ]
+}
