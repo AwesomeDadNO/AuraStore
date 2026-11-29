@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Master Directors innstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per kategori.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Master Directors",
+          "description": "Vis Master Directors i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per regissør",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "directors",
+      "title": "Regissører",
+      "description": "Velg hvilke regissørsamlinger du vil vise på siden.",
+      "fields": [
+        {
+          "id": "nolan",
+          "type": "toggle",
+          "label": "Christopher Nolan",
+          "description": "Oppenheimer, Interstellar, Inception, The Prestige, Dunkirk m.fl.",
+          "value": true
+        },
+        {
+          "id": "villeneuve",
+          "type": "toggle",
+          "label": "Denis Villeneuve",
+          "description": "Dune 1 & 2, Blade Runner 2049, Arrival, Sicario, Prisoners m.fl.",
+          "value": true
+        },
+        {
+          "id": "tarantino",
+          "type": "toggle",
+          "label": "Quentin Tarantino",
+          "description": "Pulp Fiction, Inglourious Basterds, Django Unchained, Kill Bill m.fl.",
+          "value": true
+        },
+        {
+          "id": "fincher",
+          "type": "toggle",
+          "label": "David Fincher",
+          "description": "Fight Club, Se7en, Zodiac, Gone Girl, The Social Network m.fl.",
+          "value": true
+        },
+        {
+          "id": "scorsese",
+          "type": "toggle",
+          "label": "Martin Scorsese",
+          "description": "GoodFellas, The Wolf of Wall Street, The Departed, Taxi Driver, Casino m.fl.",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

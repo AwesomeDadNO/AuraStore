@@ -1,0 +1,39 @@
+{
+  "id": "org.community.directorsshowcase",
+  "name": "Master Directors",
+  "version": "1.0.0",
+  "description": "Explore the filmographies of cinema's greatest auteur directors: Christopher Nolan, Denis Villeneuve, Quentin Tarantino, David Fincher, and Martin Scorsese.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "directors_movies",
+      "name": "Director Movies"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "directorsshowcase",
+      "title": "Master Directors",
+      "icon": "video_camera_back",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/MasterDirectors/catalogs.json",
+      "order": 42
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/MasterDirectors/settings.json"
+    }
+  }
+}

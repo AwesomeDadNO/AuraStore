@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "catalog": [
     {
+      "id": "org.community.directorsshowcase",
+      "name": "Master Directors",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Explore the filmographies of cinema greatest auteur directors: Christopher Nolan, Denis Villeneuve, Quentin Tarantino, David Fincher, and Martin Scorsese.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/MasterDirectors/manifest.json"
+    },
+    {
       "id": "org.community.imdbtoplegends",
       "name": "IMDb Top 250 & Oscar Legends",
       "version": "1.0.0",
@@ -99,6 +108,14 @@
       "requires": [
         "auracore"
       ]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.directorsshowcase",
+      "name": "Master Directors",
+      "version": "1.0.0",
+      "description": "Explore the filmographies of cinema greatest auteur directors: Christopher Nolan, Denis Villeneuve, Quentin Tarantino, David Fincher, and Martin Scorsese.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/MasterDirectors/manifest.json"
     },
     {
       "kind": "json-plugin",
