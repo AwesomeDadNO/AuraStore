@@ -1,0 +1,45 @@
+{
+  "id": "org.community.streaming-catalogs",
+  "name": "Streaming Catalogs",
+  "version": "1.0.0",
+  "description": "Trending movies and series on Netflix, HBO Max, Disney+, Apple TV+ and more. Configure to choose your favourite services.",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "streaming_movies",
+      "name": "Streaming Movies"
+    },
+    {
+      "type": "series",
+      "id": "streaming_series",
+      "name": "Streaming Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "streaming",
+      "title": "Streaming",
+      "icon": "movie",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/StreamingCatalogs/catalogs.json",
+      "order": 35
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/StreamingCatalogs/settings.json"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "description": "Trending filmer og serier på de største strømmetjenestene akkurat nå.",
+  "items": [
+    {
+      "title": "Stranger Things",
+      "description": "Når en ung gutt forsvinner, avdekker en liten by et mysterium som involverer hemmelige eksperimenter og overnaturlige krefter.",
+      "group": "Netflix"
+    },
+    {
+      "title": "Wednesday",
+      "description": "Wednesday Addams navigerer årene som student ved Nevermore Academy mens hun forsøker å mestre sine gryende synske evner.",
+      "group": "Netflix"
+    },
+    {
+      "title": "Squid Game",
+      "description": "Hundrevis av pengelense spillere takker ja til en merkelig invitasjon om å konkurrere i barneleker med dødelig utfall.",
+      "group": "Netflix"
+    },
+    {
+      "title": "Glass Onion: A Knives Out Mystery",
+      "description": "Benoit Blanc reiser til Hellas for å løse et nytt mysterium som involverer en eksentrisk tech-milliardær og hans vennegjeng.",
+      "group": "Netflix"
+    },
+    {
+      "title": "House of the Dragon",
+      "description": "Historien om huset Targaryen, satt nesten 200 år før hendelsene i Game of Thrones.",
+      "group": "HBO Max"
+    },
+    {
+      "title": "The Last of Us",
+      "description": "Joel og Ellie kjemper for å overleve på en reise gjennom et herjet USA, tjue år etter at en sopp-pandemi ødela sivilisasjonen.",
+      "group": "HBO Max"
+    },
+    {
+      "title": "Dune: Part Two",
+      "description": "Paul Atreides forener seg med Chani og fremenerne mens han søker hevn mot konspiratørene som ødela familien hans.",
+      "group": "HBO Max"
+    },
+    {
+      "title": "The Batman",
+      "description": "Batman etterforsker korrupsjon i Gotham City og forfølger Gåten, en gåtefull seriemorder som retter seg mot Gothams elite.",
+      "group": "HBO Max"
+    },
+    {
+      "title": "The Mandalorian",
+      "description": "En ensom dusørjeger reiser gjennom galaksens yttergrenser, langt fra Den nye republikkens autoritet.",
+      "group": "Disney+"
+    },
+    {
+      "title": "Loki",
+      "description": "Lupensguden Loki gjenopptar rollen som kaosets herre etter å ha stukket av med Tesseract i en alternativ tidslinje.",
+      "group": "Disney+"
+    },
+    {
+      "title": "Deadpool & Wolverine",
+      "description": "Deadpools rolige liv blir avbrutt når Time Variance Authority rekrutterer ham til å redde multiverset sammen med Wolverine.",
+      "group": "Disney+"
+    },
+    {
+      "title": "Andor",
+      "description": "Cassian Andors opprinnelseshistorie og opprørets spede begynnelse mot det tyranniske Galaktiske Imperiet.",
+      "group": "Disney+"
+    },
+    {
+      "title": "Severance",
+      "description": "Mark leder et team av kontorarbeidere hvis minner er kirurgisk delt mellom arbeid og privatliv.",
+      "group": "Apple TV+"
+    },
+    {
+      "title": "Ted Lasso",
+      "description": "En amerikansk fotballtrener reiser til Storbritannia for å lede en engelsk fotballklubb i Premier League.",
+      "group": "Apple TV+"
+    },
+    {
+      "title": "Silo",
+      "description": "I en ødelagt og giftig fremtid eksisterer et samfunn i en gigantisk underjordisk silo med strenge reguleringer.",
+      "group": "Apple TV+"
+    },
+    {
+      "title": "Slow Horses",
+      "description": "Et dysfunksjonelt team av MI5-agenter forvist til Slough House havner i sentrum av farlige nasjonale konspirasjoner.",
+      "group": "Apple TV+"
+    },
+    {
+      "title": "The Boys",
+      "description": "En gruppe årvåkne hevnere setter seg som mål å avsløre sannheten om de korrupte superheltene eid av Vought International.",
+      "group": "Prime Video"
+    },
+    {
+      "title": "Fallout",
+      "description": "200 år etter en atomapokalypse tvinges beboerne i luksuriøse tilfluktsrom opp til den bisarre og voldelige overflateverdenen.",
+      "group": "Prime Video"
+    },
+    {
+      "title": "Reacher",
+      "description": "Tidligere militærpoliti-etterforsker Jack Reacher blir urettmessig anklaget for mord i en liten by i Georgia.",
+      "group": "Prime Video"
+    },
+    {
+      "title": "The Lord of the Rings: The Rings of Power",
+      "description": "Det episke dramaet satt tusenvis av år før Tolkiens Hobbiten og Ringenes Herre, under Midgards andre tideverv.",
+      "group": "Prime Video"
+    }
+  ]
+}

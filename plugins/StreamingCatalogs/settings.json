@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "notice": "Velg hvilke strømmetjenester du vil vise i katalogen din.",
+  "sections": [
+    {
+      "id": "services",
+      "title": "Strømmetjenester",
+      "description": "Slå av eller på tjenestene du abonnerer på eller vil se trending-innhold fra.",
+      "fields": [
+        {
+          "id": "netflix",
+          "type": "toggle",
+          "label": "Netflix",
+          "description": "Topplister og trending fra Netflix",
+          "value": true
+        },
+        {
+          "id": "hbomax",
+          "type": "toggle",
+          "label": "HBO Max",
+          "description": "Topplister og trending fra HBO Max",
+          "value": true
+        },
+        {
+          "id": "disney",
+          "type": "toggle",
+          "label": "Disney+",
+          "description": "Topplister og trending fra Disney+",
+          "value": true
+        },
+        {
+          "id": "appletv",
+          "type": "toggle",
+          "label": "Apple TV+",
+          "description": "Topplister og trending fra Apple TV+",
+          "value": true
+        },
+        {
+          "id": "prime",
+          "type": "toggle",
+          "label": "Prime Video",
+          "description": "Topplister og trending fra Amazon Prime Video",
+          "value": true
+        }
+      ]
+    }
+  ]
+}
