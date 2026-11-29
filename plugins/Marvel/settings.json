@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "notice": "Konfigurer dine Marvel- og MCU-visningsinnstillinger.",
+  "sections": [
+    {
+      "id": "display",
+      "title": "Visningsinnstillinger",
+      "description": "Konfigurer visning og antall titler per fase.",
+      "fields": [
+        {
+          "id": "enabled",
+          "type": "toggle",
+          "label": "Aktiver Marvel",
+          "description": "Vis Marvel i hovedmenyen",
+          "value": true
+        },
+        {
+          "id": "limit_per_row",
+          "type": "select",
+          "label": "Antall titler per linje",
+          "description": "Velg hvor mange titler som skal vises per fase/kategori",
+          "value": "25",
+          "options": [
+            {
+              "value": "25",
+              "label": "25 titler (standard)"
+            },
+            {
+              "value": "50",
+              "label": "50 titler"
+            },
+            {
+              "value": "100",
+              "label": "Alle titler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phases",
+      "title": "Faser og universer",
+      "description": "Velg hvilke faser og tidslinjer du vil vise i katalogen din.",
+      "fields": [
+        {
+          "id": "phase1",
+          "type": "toggle",
+          "label": "Phase 1 (2008–2012)",
+          "description": "Iron Man, Captain America, Thor og The Avengers",
+          "value": true
+        },
+        {
+          "id": "phase2",
+          "type": "toggle",
+          "label": "Phase 2 (2013–2015)",
+          "description": "Iron Man 3, Winter Soldier, Guardians of the Galaxy og Age of Ultron",
+          "value": true
+        },
+        {
+          "id": "phase3",
+          "type": "toggle",
+          "label": "Phase 3 (2016–2019)",
+          "description": "Civil War, Black Panther, Infinity War og Endgame",
+          "value": true
+        },
+        {
+          "id": "phase4",
+          "type": "toggle",
+          "label": "Phase 4 (2021–2022)",
+          "description": "WandaVision, Loki, No Way Home og Wakanda Forever",
+          "value": true
+        },
+        {
+          "id": "phase5",
+          "type": "toggle",
+          "label": "Phase 5 (2023–2025)",
+          "description": "Quantumania, Guardians Vol. 3, Deadpool & Wolverine og Agatha",
+          "value": true
+        },
+        {
+          "id": "phase6",
+          "type": "toggle",
+          "label": "Phase 6 & Multiverse (2025+)",
+          "description": "The Fantastic Four, Avengers: Doomsday og Secret Wars",
+          "value": true
+        },
+        {
+          "id": "xmen",
+          "type": "toggle",
+          "label": "X-Men Universe",
+          "description": "X-Men, Wolverine-trilogien, First Class og Logan",
+          "value": true
+        },
+        {
+          "id": "animation",
+          "type": "toggle",
+          "label": "Marvel Animation",
+          "description": "X-Men '97, What If...?, Spider-Verse og animasjonsserier",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

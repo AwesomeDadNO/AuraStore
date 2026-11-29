@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "catalog": [
     {
+      "id": "org.community.marvel",
+      "name": "Marvel",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/Marvel/manifest.json"
+    },
+    {
+      "id": "org.community.streaming-catalogs",
+      "name": "Streaming Catalogs",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Offisiell",
+      "description": "Trending filmer og serier på Netflix, HBO Max, Disney+, Apple TV+ og Prime Video.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StreamingCatalogs/manifest.json"
+    },
+    {
       "id": "no.aura.streams",
       "name": "AuraStreams",
       "version": "1.0.0",
@@ -34,6 +52,22 @@
       "kind": "builtin-module",
       "id": "aura.home",
       "requires": ["auracore"]
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.marvel",
+      "name": "Marvel",
+      "version": "1.0.0",
+      "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/Marvel/manifest.json"
+    },
+    {
+      "kind": "json-plugin",
+      "id": "org.community.streaming-catalogs",
+      "name": "Streaming Catalogs",
+      "version": "1.0.0",
+      "description": "Trending filmer og serier på Netflix, HBO Max, Disney+, Apple TV+ og Prime Video.",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StreamingCatalogs/manifest.json"
     },
     {
       "kind": "json-plugin",

@@ -12,6 +12,15 @@
       "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/StreamingCatalogs/manifest.json"
     },
     {
+      "id": "org.community.marvel",
+      "name": "Marvel",
+      "version": "1.0.0",
+      "publisher": "Aura Community",
+      "badge": "Community",
+      "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+      "manifestUrl": "https://awesomedadno.github.io/AuraStore/plugins/Marvel/manifest.json"
+    },
+    {
       "id": "org.community.subtitles.nordic",
       "name": "Nordic Subtitles",
       "version": "1.0.0",

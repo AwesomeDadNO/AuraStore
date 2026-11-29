@@ -1,0 +1,45 @@
+{
+  "id": "org.community.marvel",
+  "name": "Marvel",
+  "version": "1.0.0",
+  "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+  "publisher": "Aura Community",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "marvel_movies",
+      "name": "Marvel Movies"
+    },
+    {
+      "type": "series",
+      "id": "marvel_series",
+      "name": "Marvel Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  },
+  "aura": {
+    "page": {
+      "enabled": true,
+      "route": "marvel",
+      "title": "Marvel",
+      "icon": "movie",
+      "layout": "catalog_rows",
+      "path": "/AuraStore/plugins/Marvel/catalogs.json",
+      "order": 36
+    },
+    "settings": {
+      "path": "/AuraStore/plugins/Marvel/settings.json"
+    }
+  }
+}
